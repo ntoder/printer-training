@@ -2,7 +2,7 @@
 <html lang="he" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>איך משתמשים במדפסת</title>
-<meta name="claude:search" content="Interactive Hebrew training video for teachers on using a Konica Minolta printer. Eight short animated clips show the printer's touchscreen, its booklet tray and the Word print window; each ends with a question that must be answered correctly to continue. Teachers type their name first and see a score at the end. Light page with the school logo, a large screen, captions and Hebrew narration that can be turned off. Also: סרטון הדרכה למדפסת, צילום, חוברת, הדפסה מהמחשב.">
+<meta name="claude:search" content="Interactive Hebrew training video for teachers on using a Konica Minolta printer. Fourteen short animated clips show the printer's touchscreen, its booklet tray the Word print window, refilling paper and what to do when it jams; each ends with a question that must be answered correctly to continue. Teachers type their name first and see a score at the end. Light page with the school logo, a large screen, captions and Hebrew narration that can be turned off. Also: סרטון הדרכה למדפסת, צילום, חוברת, הדפסה מהמחשב.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap">
 <style>
 :root{color-scheme:light;--bg:#f1f4f8;--deep:#083a5c;--ink:#1f2933;--mu:#5b6775;--ln:#d5dde6;--sky:#e3eef7;--cy:#0b4f7c;--ye:#f2b63d;--dark:#1f2933;--ok:#1f7a50;--no:#b83232;--gr:linear-gradient(270deg,#0b4f7c,#f2b63d 55%,#9ccf9f)}
@@ -24,12 +24,12 @@ h1{font-size:clamp(23px,3.2vw,34px);font-weight:800;line-height:1.1;margin:0;col
 #nm h2{margin:0 0 6px;font-size:clamp(28px,4vw,38px);line-height:1.1;color:var(--cy)}#nm p{margin:0 0 18px}#nm label{display:block;font-weight:700;margin-bottom:6px}
 #nm input{width:100%;font:inherit;font-size:20px;min-height:54px;padding:8px 14px;border:2px solid #9fb3da;border-radius:10px;background:#fff;color:var(--ink)}
 #nm #ne{color:var(--no);font-weight:700;min-height:1.5em;margin:6px 0 10px}#nm #ni{margin:16px 0 0;font-size:15px;color:var(--mu)}
-#ch{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;padding:0;margin-block:0 12px;list-style:none}
+#ch{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:6px;padding:0;margin-block:0 12px;list-style:none}
 #ch button{width:100%;text-align:start;padding:0 0 4px;font-size:clamp(13px,1.6vw,14px);line-height:1.25;min-height:44px;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start}
 #ch button:disabled{cursor:default;color:var(--mu)}
 #ch i{display:block;height:7px;border-radius:4px;background:#fff;box-shadow:inset 0 0 0 1px #c3cfdb;margin-bottom:6px;flex:none;overflow:hidden}
 #ch i b{display:block;height:100%;width:0;background:var(--c);transition:width .4s}
-#now{display:none;margin:0 0 10px;font-weight:700;color:var(--cy)}@media(max-width:640px){#ch span{display:none}#ch button{min-height:30px;padding-top:8px}#ch{margin-bottom:0}#now{display:block}}
+#now{display:none;margin:0 0 10px;font-weight:700;color:var(--cy)}@media(max-width:860px){#ch span{display:none}#ch button{min-height:30px;padding-top:8px}#ch{margin-bottom:0}#now{display:block}}
 #ch [aria-current]{font-weight:700;color:var(--cy)}
 #st{position:relative;aspect-ratio:1600/938;overflow:hidden;border-radius:18px;border:7px solid #0000;background:linear-gradient(var(--dark),var(--dark)) padding-box,var(--gr) border-box;box-shadow:0 14px 34px #10182833}
 #st.sm{width:min(100%,58vh)}
@@ -59,6 +59,20 @@ h1{font-size:clamp(23px,3.2vw,34px);font-weight:800;line-height:1.1;margin:0;col
 #dg>div{position:absolute;left:373px;top:31px;width:449px;height:461px;transform:scale(1.9);transform-origin:0 0;background:#f0f0f0;border:1px solid #888;box-shadow:0 8px 26px #0007}
 #dg i{position:absolute;font-style:normal;white-space:nowrap}#dg .f{background:#fff;border:1px solid #ccc;border-bottom-color:#555;padding:3px 5px;letter-spacing:2px}#dg .g{color:#999}#dg .g.f{background:#f0f0f0;border-color:#ccc;letter-spacing:0}
 #dg .x{border:1px solid #d5d5d5}#dg .b{background:#fdfdfd;border:1px solid #ccc;border-radius:3px;display:grid;place-items:center}#dg .o{width:13px;height:13px;border-radius:50%;border:1px solid #aaa}
+#sc{position:absolute;inset:0;background:#dcebf7;opacity:0;transition:opacity .35s}#sc svg{width:1600px;height:938px;display:block;direction:ltr}#sc text{font-family:Heebo,Arial;font-weight:800;direction:rtl}#sc .in{animation:drop .8s .5s both}#sc .out{animation:gl 1.4s .7s both}@keyframes gl{from{transform:translateY(-150px)}}
+#pp{position:absolute;inset:0;overflow:hidden;direction:rtl;font:500 25px/1.1 Heebo,Arial;color:#14203f}
+#pp i{position:absolute;font-style:normal;display:flex;align-items:center}
+#pp .tab{border-radius:8px 8px 6px 6px;box-shadow:0 0 0 2000px #0f1a48a6;outline:5px solid #cfe9ff}
+#pp .box{background:linear-gradient(#cfe6fb,#e3f2fd);border-radius:10px;box-shadow:0 10px 30px #0008;border-top:16px solid #a9cdf0}
+#pp .grp{background:#9fc0ea88;border-radius:8px}
+#pp .btn{background:linear-gradient(#fff,#e4e8ef);border-radius:6px;box-shadow:3px 4px 0 #35466f;padding:4px 14px;gap:12px;justify-content:space-between;text-align:right;white-space:pre-line}
+#pp .btn.sel{background:linear-gradient(#fff3c9,#f6cf6a);box-shadow:0 0 0 4px #f2b400,3px 6px 0 #35466f}
+#pp .btn.dim{opacity:.4;box-shadow:none;border:2px solid #35466f}
+#pp .btn.c{justify-content:center;text-align:center}
+#pp .rd{border-radius:50%;background:linear-gradient(#fff,#d5dae3);box-shadow:2px 5px 8px #0007;justify-content:center;font-weight:700}
+#pp .lb{white-space:nowrap}#pp svg{flex:none;display:block;direction:ltr}
+#rg.mn i{border-color:#e0301e;box-shadow:0 0 0 3px #fff}
+.dot{position:absolute;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fffbd8,#f2c200 60%,#a67c00);box-shadow:0 2px 5px #0008;animation:pop .5s}
 /* Word */
 #ms{background:#fff;color:#222;direction:rtl;font:24px/1.2 "Segoe UI",Heebo,Arial}
 #ms>*{position:absolute}
@@ -78,14 +92,14 @@ h1{font-size:clamp(23px,3.2vw,34px);font-weight:800;line-height:1.1;margin:0;col
 </style>
 <header><img src="logo.png" alt="נצח ישראל"><h1>איך משתמשים במדפסת</h1></header>
 <main>
-<form id="nm"><h2>ברוכים הבאים</h2><p>שמונה קטעים קצרים. אחרי כל קטע עונים נכון וממשיכים.</p>
+<form id="nm"><h2>ברוכים הבאים</h2><p>לפניכם 14 קטעים קצרים. אחרי כל קטע תופיע שאלה, ותשובה נכונה פותחת את הקטע הבא.</p>
 <label for="nf">שם פרטי ושם משפחה</label><input id="nf" name="teacher" type="text" maxlength="60" autocomplete="off" required>
-<p id="ne" role="alert"></p><button class="pr" id="gb">התחלה</button><p id="ni" hidden>בסיום, השם והציון נשלחים להנהלת בית הספר.</p></form>
+<p id="ne" role="alert"></p><button class="pr" id="gb">התחלה</button><p id="ni" hidden>בסיום ההדרכה, השם והציון נשלחים להנהלת בית הספר.</p></form>
 <ol id="ch" hidden></ol><p id="now" hidden></p>
 <div id="st" hidden><div id="wd">
 <img id="s-copy" src="copy.jpg" alt=""><img id="s-app" src="app.jpg" alt=""><img id="s-off" src="off.jpg" alt=""><img id="s-book" src="book.jpg" alt=""><img id="s-booka3" src="booka3.jpg" alt="">
 <img id="s-tray1" src="tray1.jpg" alt=""><img id="s-tray2" src="tray2.jpg" alt="">
-<div id="ms" aria-hidden="true"></div><div id="dg" aria-hidden="true"></div><div id="ex"></div><div id="rg"></div><div id="tp"></div><div id="hs"></div></div>
+<div id="ms" aria-hidden="true"></div><div id="dg" aria-hidden="true"></div><div id="sc" aria-hidden="true"></div><div id="pp" aria-hidden="true"></div><div id="ex"></div><div id="rg"></div><div id="tp"></div><div id="hs"></div></div>
 
 </div>
 <style>
@@ -105,17 +119,18 @@ h1{font-size:clamp(23px,3.2vw,34px);font-weight:800;line-height:1.1;margin:0;col
 #ac{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 #en{background:linear-gradient(#fff,#fff) padding-box,var(--gr) border-box;border-top:6px solid #0000;color:var(--dark);border-radius:14px;padding:clamp(20px,4vw,40px);max-width:1000px;width:100%;box-shadow:0 1px 2px #1018280f,0 4px 16px #1018281a}
 #en h2{font-size:clamp(28px,4vw,42px);line-height:1.1;margin:0 0 8px}
-#en section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:24px 32px;margin:26px 0}
+#en section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:24px 32px;margin:26px 0}
 #en #es{font-size:20px;margin:0}#sv{margin:6px 0 10px;font-weight:700}#sv.ok{color:var(--ok)}#sv.no{color:var(--no)}#en h3{margin:0 0 6px;font-size:21px;border-top:6px solid var(--c);padding-top:10px}#en ol{margin:0;padding-inline-start:22px}
 </style>
 <div id="lo" hidden>
-<div id="pl"><p id="cp"></p><div class="ct"><button id="bp">השהיה</button><button id="br">מהתחלת הקטע</button><button id="bv">קול: פועל</button></div></div>
+<div id="pl"><p id="cp"></p><div class="ct"><button id="bp">השהיה</button><button id="br">לתחילת הקטע</button><button id="bv">קול: פועל</button></div></div>
 <div id="qu" hidden><h2 id="qt" tabindex="-1"></h2><p id="qh"></p><div id="op"></div><p id="fb" aria-live="polite"></p><div id="ac"><button class="pr" id="nx" hidden>לקטע הבא</button><button class="gh" id="rw">צפייה חוזרת בקטע</button></div></div>
 </div>
 <div id="en" hidden><h2 id="et" tabindex="-1">סיימתם!</h2><p id="es"></p><p id="sv" role="status"></p><button class="gh" id="re" type="button" hidden>שליחה חוזרת</button>
-<section><div style="--c:#0b4f7c"><h3>צילום רגיל</h3><ol><li>מניחים את הדפים</li><li>בוחרים דו-צדדי או הידוק לפי הצורך</li><li>מצלמים עותק אחד ובודקים</li><li>יצא טוב? מצלמים את השאר</li></ol></div>
-<div style="--c:#f2b63d"><h3>חוברת</h3><ol><li>יישום, ואז חוברת</li><li>דולק</li><li>כריכה ימנית</li><li>הידוק במרכז וקיפול</li><li>נייר A3 ממגש 2</li><li>אישור, ואז התחל</li><li>נשארים ליד המדפסת ומוציאים כל 10 חוברות</li></ol></div>
-<div style="--c:#8cc490"><h3>מהמחשב</h3><ol><li>קובץ, ואז הדפס</li><li>בוחרים מדפסת בלי הודעת שגיאה</li><li>משאירים עותק אחד ולוחצים הדפס</li><li>מקלידים את הקוד בשדה Password ולוחצים OK</li><li>יצא טוב? מדפיסים את השאר</li></ol></div></section>
+<section><div style="--c:#0b4f7c"><h3>צילום רגיל</h3><ol><li>מניחים את הדפים</li><li>יש נקודות צהובות? לוחצים על איפוס</li><li>בוחרים נייר, זום, דו-צדדי וגימור לפי הצורך</li><li>מצלמים עותק אחד ובודקים</li><li>יצא טוב? מצלמים את השאר</li></ol></div>
+<div style="--c:#f2b63d"><h3>חוברת</h3><ol><li>לוחצים על יישום, ואז על חוברת</li><li>לוחצים על דולק</li><li>בוחרים כריכה ימנית</li><li>בוחרים הידוק במרכז וקיפול</li><li>בוחרים נייר A3 ממגש 2</li><li>לוחצים על אישור, ואז על התחל</li><li>נשארים ליד המדפסת ומפנים את המגש אחרי כל 10 חוברות</li></ol></div>
+<div style="--c:#8cc490"><h3>מהמחשב</h3><ol><li>לוחצים על קובץ, ואז על הדפס</li><li>בוחרים מדפסת בלי הודעת שגיאה</li><li>משאירים עותק אחד ולוחצים על הדפס</li><li>מקלידים את הקוד בשדה Password ולוחצים על OK</li><li>יצא טוב? מדפיסים את השאר</li></ol></div>
+<div style="--c:#b9c77f"><h3>נייר ותקלות</h3><ol><li>ממלאים את כל המגירה</li><li>מורידים ארגז שלם, לא חבילות</li><li>לא יצאה הדפסה? מוודאים שבוטלה ומאפסים</li><li>תקלה שלא נפתרה? מעדכנים את הרב שמריהו, מבטלים הדפסות ומשאירים שלט</li></ol></div></section>
 <button class="pr" id="ag">מורה נוסף</button></div>
 </main>
 <script>
@@ -143,7 +158,64 @@ $('dg').innerHTML='<div>'+B(0,0,447,30,'','" style="background:#e6f4f1;')+T(9,8,
 +T(58,116,'User Name','g')+B(58,133,137,21,'user','f g')+T(58,162,'Password','g')+B(58,179,137,21,'','f g')+B(25,217,147,20,'Server Setting...','b g')+T(258,62,'Department Name')+B(258,79,137,22,'','f')+T(258,107,'Password')+'<i id="cd" class="f" style="left:258px;top:124px;width:137px;height:24px"></i>'
 +B(290,290,132,22,'Verify')+T(41,325,'Enable Single Sign-On functionality for printing functions','g')+B(25,325,13,13,'','x')+B(12,413,423,1,'','x')+B(190,427,73,21,'OK')+B(272,427,73,21,'Cancel')+B(354,427,73,21,'Help')+'</div>';
 const R={st:[1262,842,314,80],cnt:[890,66,165,108],row:[5,608,1185,210],dup:[858,614,160,200],fin:[1026,614,162,180],qs:[1130,496,256,110],rs:[312,842,216,80],ap:[1238,756,160,62],bk:[708,72,160,174],on:[62,244,82,80],ri:[356,636,274,64],ce:[700,528,318,76],pa:[1046,344,320,110],ok:[1272,714,94,92],hd:[360,66,520,106],sel:[800,312,490,66],cop:[870,110,260,62],prb:[1150,110,140,140],fi:[1326,384,274,53]};
+
+// תפריטי השורה התחתונה, מצוירים לפי המסכים של המדפסת
+const TB=[[8,618,162,150],[180,618,162,150],[352,618,160,150],[524,618,158,150],[692,618,156,150],[858,618,158,150],[1026,618,160,150]];
+const el=(c,[x,y,w,h],t='')=>`<i class="${c}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px">${t}</i>`;
+const lb=(x,y,t,z=24)=>`<i class="lb" style="left:${x}px;top:${y}px;font-size:${z}px">${t}</i>`;
+const sv=(w,b)=>`<svg width="${w}" height="52" viewBox="0 0 ${w} 52">${b}</svg>`;
+const sh=(x,y,t='',w=26,h=34)=>`<path d="M${x} ${y}h${w}v${h}h${-w}z" fill="#fff" stroke="#14203f" stroke-width="3"/><text x="${x+w/2}" y="${y+h/2+6}" text-anchor="middle" font-size="18" font-weight="800" font-family="Arial" fill="#14203f">${t}</text>`;
+const two=(x)=>`<path d="M${x} 6h30v28l-12 12h-18z" fill="#fff" stroke="#14203f" stroke-width="3"/><path d="M${x+30} 34h-12v12" fill="#c3cbdc" stroke="#14203f" stroke-width="2"/><text x="${x+9}" y="24" font-size="17" font-weight="800" font-family="Arial">1</text><text x="${x+18}" y="33" font-size="15" font-weight="800" font-family="Arial">2</text>`;
+const one=x=>sh(x,4,'1')+sh(x+18,14,'2'),ar=x=>`<path d="M${x} 18l12 9-12 9z" fill="#1f6fd0"/>`;
+const ln=(x,y,w,n)=>Array.from({length:n},(_,j)=>`<path d="M${x} ${y+j*7}h${w}" stroke="#14203f" stroke-width="2.5"/>`).join('');
+const pic=(x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#7fd0ea" stroke="#14203f" stroke-width="2"/><path d="M${x+1} ${y+h-1}l${w*.35} ${-h*.55} ${w*.25} ${h*.3} ${w*.15} ${-h*.2} ${w*.22} ${h*.45}z" fill="#2c8a5a"/>`;
+const sw=(...c)=>c.map((f,j)=>`<rect x="${4+(j%2)*22}" y="${4+(j>>1)*22}" width="22" height="22" fill="${f}"/>`).join('');
+const IC={txt:sv(46,sh(6,3,'',34,46)+ln(12,14,22,5)),mix:sv(60,`<path d="M4 8h24l2 3 2-3h24v36h-24l-2 3-2-3h-24z" fill="#fff" stroke="#14203f" stroke-width="3"/>`+pic(9,15,16,18)+ln(35,16,16,4)),img:sv(60,`<path d="M4 8h24l2 3 2-3h24v36h-24l-2 3-2-3h-24z" fill="#fff" stroke="#14203f" stroke-width="3"/>`+pic(9,14,16,24)+pic(35,14,16,24)),dm:sv(46,sh(6,3,'A',34,46)),cp:sv(60,sh(4,4,'',30,36)+sh(20,12,'',30,36)),pt:sv(46,sh(6,3,'',34,46)+pic(11,9,24,14)+ln(12,30,22,3)),ph:sv(60,pic(5,8,48,36)),mp:sv(60,`<rect x="4" y="6" width="50" height="38" fill="#e3f4ff" stroke="#14203f" stroke-width="3"/><path d="M10 26h38M20 12v26M36 12v26" stroke="#14203f" stroke-width="3"/>`),
+ac:sv(54,`<rect x="3" y="3" width="26" height="26" fill="#222"/><g transform="translate(16 14) scale(.8)">${sw('#35a7e0','#e34aa0','#f2d21b','#222')}</g>`),fc:sv(54,sw('#35a7e0','#e34aa0','#f2d21b','#222')),bk:sv(54,'<rect x="4" y="4" width="44" height="44" fill="#1b1b1b"/>'),tc:sv(54,'<rect x="4" y="4" width="44" height="22" fill="#e0402f"/><rect x="4" y="26" width="44" height="22" fill="#222"/>'),sc:sv(54,'<rect x="4" y="4" width="22" height="44" fill="#e0402f"/><rect x="26" y="4" width="22" height="44" fill="#f2b98a"/>'),
+s11:sv(118,one(2)+ar(52)+one(68)),s12:sv(108,one(2)+ar(52)+two(70)),s21:sv(108,two(4)+ar(42)+one(60)),s22:sv(100,two(4)+ar(44)+two(64)),
+n1:sv(66,sh(4,8,'1')+sh(36,8,'2')),n2:sv(66,`<path d="M6 8h54v36h-54zM33 8v36" fill="#fff" stroke="#14203f" stroke-width="3"/><text x="13" y="33" font-size="20" font-weight="800">1</text><text x="41" y="33" font-size="20" font-weight="800">2</text>`),n4:sv(50,`<path d="M6 4h38v44h-38zM25 4v44M6 26h38" fill="#fff" stroke="#14203f" stroke-width="3"/><g font-size="15" font-weight="800"><text x="11" y="21">1</text><text x="30" y="21">2</text><text x="11" y="42">3</text><text x="30" y="42">4</text></g>`),n8:sv(50,'<path d="M10 3h32v46h-32zM26 3v46M10 14.5h32M10 26h32M10 37.5h32" fill="#fff" stroke="#14203f" stroke-width="3"/>'),
+g:sv(120,sh(4,4,'1')+sh(20,14,'1')+sh(64,4,'2')+sh(80,14,'2')),m:sv(120,sh(4,4,'1')+sh(20,14,'2')+sh(64,4,'1')+sh(80,14,'2')),of:sv(60,sh(4,4,'',26,22)+sh(20,12,'',26,22)+sh(6,24,'',26,22)),
+c1:sv(50,sh(6,4,'',36,44)+'<path d="M12 11h9" stroke="#d99a00" stroke-width="6"/>'),c2:sv(50,sh(6,4,'',36,44)+'<path d="M13 9v10M13 32v10" stroke="#d99a00" stroke-width="6"/>'),bo:sv(60,'<path d="M4 8q14-5 26 3q12-8 26-3v34q-14-4-26 4q-12-8-26-4zM30 11v35" fill="#fff" stroke="#14203f" stroke-width="3"/>')};
+const bt=(R,t,ic='',c='')=>el('btn '+c,R,`<span>${t}</span>${ic?IC[ic]:''}`);
+const okc=el('rd',[1206,548,92,92],'בטל')+el('rd',[1310,548,92,92],'אישור'),cl=x=>el('rd',[x,556,88,88],'סגור');
+const M={
+oT:[40,84,470,86],oM:[40,184,470,86],oC:[40,484,470,86],
+cA:[195,84,440,76],cF:[195,170,440,76],cB:[195,256,440,76],
+pA:[45,128,310,76],p1:[430,128,300,76],p2:[430,222,300,76],p3:[430,316,300,76],pH:[750,128,300,76],
+z:i=>[42+i*121,372,113,136],
+d:i=>[45,150+i*96,350,82],n:i=>[850,150+i*96,250,82],
+f:i=>[45,150+i*96,350,82],s:i=>[440,186+i*90,300,76],ok:[1310,548,92,92]};
+const PP={
+orig:()=>el('tab',TB[0])+el('box',[12,44,1190,560])+bt(M.oT,'טקסט','txt')+bt(M.oM,'טקסט/תמונה\nמודפסים','mix','sel')+bt([40,284,470,86],'תמונה מודפסת','img')+bt([40,384,470,86],'מקור סיכות','dm')+bt(M.oC,'נייר מועתק','cp')+bt([540,184,450,86],'נייר תמונה\nטקסט/תמונה','pt')+bt([540,284,450,86],'תמונה\nנייר תמונה','ph')+bt([540,384,450,86],'מפה','mp')+cl(1090),
+color:()=>el('tab',TB[1])+el('box',[170,44,930,560])+bt(M.cA,'צבע אוטומטי','ac')+bt(M.cF,'צבע מלא','fc')+bt(M.cB,'שחור','bk','sel')+bt([195,342,440,76],'2 צבעים (עדיפות טקסט)','tc')+bt([195,428,440,76],'2 צבעים (עדיפות תמונה)','tc')+bt([195,514,440,76],'צבע יחיד','sc')+cl(985),
+dens:()=>el('tab',TB[2])+el('box',[330,270,1080,330])+['#fff','#e2e5ea','#c5cad4','#a5abb8','#858c9c','#666d7e','#474d5c','#292d38','#0c0d12'].map((c,i)=>el(i==4?'btn sel':'btn',[368+i*112,356,92,100])+`<i style="left:${378+i*112}px;top:366px;width:72px;height:80px;background:${c}"></i>`).join('')+lb(394,312,'-4')+lb(852,312,'0')+lb(1290,312,'+4')+lb(388,474,'בהיר',28)+lb(836,474,'רגיל',28)+lb(1290,474,'כהה',28)+okc,
+paper:()=>el('tab',TB[3])+el('box',[12,74,1388,530])+el('grp',[30,108,1040,470])+bt(M.pA,'אוטומטי')+bt(M.p1,'<b dir="ltr">1 &nbsp; A4</b>')+bt(M.p2,'<b dir="ltr">2 &nbsp; A3</b>')+bt(M.p3,'<b dir="ltr">3 &nbsp; A4</b>','','sel')+bt(M.pH,'<b dir="ltr">A3</b> ידני')+bt([1100,150,280,76],'הגדרת המגש')
+ +'<svg viewBox="0 0 330 300" style="position:absolute;left:55px;top:236px;width:330px;height:300px"><path d="M40 60h90V20h130v240H40z" fill="#5b6472"/><path d="M42 96-6 74M42 128-6 106" stroke="#5b6472" stroke-width="14"/><g stroke="#14203f" stroke-width="2.5" font-family="Arial" font-weight="800" font-size="22"><path d="M130 130h130v36H130zM130 170h130v36H130z" fill="#fff"/><path d="M130 210h130v54H130z" fill="#f2c200"/><path d="M262 160l54-14v12l-54 14z" fill="#f3b6b0"/><g stroke="none" fill="#14203f"><text x="140" y="156">1</text><text x="140" y="196">2</text><text x="140" y="244">3</text></g></g></svg>'+lb(470,430,'נייר רגיל')+lb(470,468,'<span dir="ltr">60-90 g/m²</span>')+cl(1290),
+zoom:()=>el('tab',TB[4])+el('box',[20,74,1384,530])+bt([45,120,220,72],'אוטומטי','','c')+el('rd',[400,122,68,68],'−')+el('btn',[490,112,300,88],'').replace('class="btn"','class="btn" data-k')+`<i style="left:490px;top:112px;width:300px;height:88px;background:#111;color:#fff;justify-content:center;font-size:46px;border-radius:6px"><span dir="ltr">100.0 %</span></i>`+el('rd',[812,122,68,68],'+')+lb(545,210,'<span dir="ltr">25.0% - 400.0%</span>')+bt([490,256,300,64],'מינימאלי','','c')+bt([930,120,190,72],'ידני','','c')+el('grp',[30,350,1112,180])
+ +[['50.0%',''],['70.7%','A3 ▸ A4\nB4 ▸ B5'],['81.6%','B4 ▸ A4'],['86.6%','A3 ▸ B4\nA4 ▸ B5'],['100.0%','x1.0'],['115.4%','B4 ▸ A3\nB5 ▸ A4'],['122.4%','A4 ▸ B4'],['141.4%','A4 ▸ A3\nB5 ▸ B4'],['200.0%','']].map(([a,b],i)=>el('btn c'+(i==4?' sel':''),M.z(i),`<span dir="ltr" style="font-size:21px;line-height:1.35"><b>${a}</b>\n${b}</span>`)).join('')+['400.0%','200.0%','50.0%'].map((t,i)=>bt([1180,120+i*72,200,58],`<span dir="ltr">${t}</span>`,'','c')).join('')+bt([1180,366,200,90],'קבע זום','','c')+okc,
+dup:()=>el('tab',TB[5])+el('box',[20,74,1384,530])+lb(200,108,'מקור ‹ פלט')+el('grp',[34,140,372,400])+[['חד צדדי ‹\nחד צדדי','s11'],['חד צדדי ‹\nדו צדדי','s12'],['דו צדדי ‹\nחד צדדי','s21'],['2 צד ‹ 2 צד','s22']].map(([t,c],i)=>bt(M.d(i),t,c,i?'':'sel')).join('')+lb(560,108,'מיקום כריכה')+el('grp',[424,140,400,400])+[0,1,2,3].map(i=>[0,1].map(j=>bt([436+j*196,150+i*96,180,82],['אוט׳','כרוך שמאל','כריכה ימנית','כרוך מעלה'][i],'','dim c')).join('')).join('')+lb(1020,108,'שלב')+el('grp',[839,140,272,400])+[['כבוי','n1'],['2 ב-1','n2'],['4 ב-1','n4'],['8 ב-1','n8']].map(([t,c],i)=>bt(M.n(i),t,c,i?'':'sel')).join('')+bt([1130,140,254,120],'כיוון מקור','','c')+okc,
+fin:()=>el('tab',TB[6])+el('box',[20,74,1384,530])+lb(240,108,'קבוצה/מיון')+el('grp',[34,140,372,304])+bt(M.f(0),'אוטומטי','m','sel')+bt(M.f(1),'קבוצה','g')+bt(M.f(2),'מיון','m')+bt([45,456,350,78],'היסט','of')+lb(660,108,'הידוק')+el('grp',[424,140,660,400])+bt(M.s(0),'כבוי','','sel')+bt(M.s(1),'פינה','c1')+bt(M.s(2),'מיקום 2','c2')+bt([590,462,300,64],'הגדרת מיקום','','dim c')+bt([1110,140,274,120],'קפל/כרוך\nכבוי','bo')+okc};
+// ציורים לקטעים של נייר ותקלות
+const FL='<path d="M0 760h1600v178H0z" fill="#c3d2de"/>';
+const RM=(x,y,w=230,h=74)=>`<g transform="translate(${x} ${y})"><path d="M0 0l40-30h${w}l-40 30z" fill="#fff" stroke="#14203f" stroke-width="4"/><path d="M${w} 0l40-30v${h}l-40 30z" fill="#c9d6e6" stroke="#14203f" stroke-width="4"/><path d="M0 0h${w}v${h}H0z" fill="#f7fafc" stroke="#14203f" stroke-width="4"/><path d="M0 22h${w}v30H0z" fill="#0b4f7c"/><text x="${w/2}" y="45" text-anchor="middle" font-size="24" fill="#fff">A4</text></g>`;
+const BX=(x,y)=>`<g transform="translate(${x} ${y})"><path d="M0 0l50-36h300l-50 36z" fill="#e2b77c" stroke="#14203f" stroke-width="4"/><path d="M300 0l50-36v190l-50 36z" fill="#b98a4e" stroke="#14203f" stroke-width="4"/><path d="M0 0h300v190H0z" fill="#d3a263" stroke="#14203f" stroke-width="4"/><path d="M130 0h40v190h-40z" fill="#efd3a5"/><text x="150" y="120" text-anchor="middle" font-size="40" fill="#14203f">נייר</text></g>`;
+const MC=(x,y,op='')=>`<g transform="translate(${x} ${y})"><path d="M-150 150l150 60M-150 280l150 60" stroke="#5b6472" stroke-width="26" stroke-linecap="round"/><path d="M0 60h440v590H0z" fill="#4a5262" stroke="#14203f" stroke-width="5"/><path d="M-10 0h460v70H-10z" fill="#e9edf2" stroke="#14203f" stroke-width="5"/><path d="M250 84h170l14 84H264z" fill="#4fa8e8" stroke="#14203f" stroke-width="5"/><g fill="#e9edf2" stroke="#14203f" stroke-width="4"><path d="M20 330h400v74H20zM20 414h400v74H20zM20 498h400v134H20z"/></g><path d="M180 362h80M180 446h80M180 560h80" stroke="#14203f" stroke-width="10" stroke-linecap="round"/>${op}</g>`;
+const OK=(x,y)=>`<g transform="translate(${x} ${y})"><circle r="52" fill="#1f7a50"/><path d="M-24 2l17 18 32-38" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></g>`,NO=(x,y)=>`<g transform="translate(${x} ${y})"><circle r="52" fill="#b83232"/><path d="M-20-20l40 40M20-20l-40 40" stroke="#fff" stroke-width="13" stroke-linecap="round"/></g>`;
+const DR=(x,y,b)=>`<g transform="translate(${x} ${y})"><path d="M0 0l90-90h470l-90 90z" fill="#2b3342" stroke="#14203f" stroke-width="5"/>${b}<path d="M0 0h470v150H0z" fill="#e9edf2" stroke="#14203f" stroke-width="5"/><path d="M470 0l90-90v150l-90 90z" fill="#b8c2cf" stroke="#14203f" stroke-width="5"/><path d="M185 75h100" stroke="#14203f" stroke-width="14" stroke-linecap="round"/></g>`;
+const FULL='<g class="in"><path d="M40-10l70-70h400l-70 70z" fill="#fff" stroke="#14203f" stroke-width="4"/><path d="M40-10v-80l70-70h400v80l-70 70z" fill="#fff" stroke="#14203f" stroke-width="4"/><path d="M40-90h400v80M440-90l70-70M40-74h400M40-58h400M40-42h400M40-26h400" fill="none" stroke="#9fb0c4" stroke-width="3"/></g>',FEW='<g class="in"><path d="M70-14l54-54h340l-54 54z" fill="#fff" stroke="#14203f" stroke-width="4"/><path d="M70-22l54-54h340l-54 54z" fill="#fff" stroke="#14203f" stroke-width="4"/></g>';
+const svg=b=>`<svg viewBox="0 0 1600 938">${FL}${b}</svg>`;
+const SC={
+mc:()=>svg(MC(580,130)),
+fill:()=>svg(MC(230,130)+DR(790,640,FULL)+OK(1430,300)),
+whole:()=>svg(DR(110,600,FEW)+NO(390,250)+DR(900,600,FULL)+OK(1180,250)+'<path d="M800 160v560" stroke="#9fb0c4" stroke-width="5" stroke-dasharray="16 14"/>'),
+pile:()=>svg([0,1,2,3,4].map(j=>RM(420,700-j*76)+RM(700,700-j*76)+RM(980,700-j*76)).join('')+OK(800,180)),
+box:()=>svg([[250,730],[560,730],[870,730]].map(([x])=>BX(x,570)).join('')+BX(400,380-0)+BX(710,380)+'<g class="out">'+BX(1200,560)+'</g><path d="M1080 250q180 0 230 170" fill="none" stroke="#1f7a50" stroke-width="16" stroke-linecap="round"/><path d="M1282 392l32 48 24-54z" fill="#1f7a50"/>'+OK(1430,300)),
+jam:()=>svg(MC(560,130,'<g><path d="M-190 170l60-46 34 40 40-52 40 60 60-24" fill="none" stroke="#fff" stroke-width="34" stroke-linejoin="round"/><path d="M-190 170l60-46 34 40 40-52 40 60 60-24" fill="none" stroke="#14203f" stroke-width="4"/></g>')+'<g transform="translate(1220 330)"><path d="M0-110l130 230h-260z" fill="#f2b63d" stroke="#14203f" stroke-width="7" stroke-linejoin="round"/><path d="M0-40v78" stroke="#14203f" stroke-width="18" stroke-linecap="round"/><circle cy="78" r="11" fill="#14203f"/></g>'),
+tell:()=>svg(MC(300,130)+'<g class="in"><path d="M860 200h600q30 0 30 30v200q0 30-30 30h-420l-90 90v-90h-90q-30 0-30-30V230q0-30 30-30z" fill="#fff" stroke="#14203f" stroke-width="6"/><text x="1160" y="310" text-anchor="middle" font-size="62" fill="#0b4f7c">הרב שמריהו,</text><text x="1160" y="395" text-anchor="middle" font-size="54" fill="#14203f">המכונה נתקעה</text></g>'),
+sign:()=>svg(MC(580,130,'<g class="in"><path d="M40 90h360v220H40z" fill="#fff" stroke="#14203f" stroke-width="6" transform="rotate(-3 220 200)"/><g transform="rotate(-3 220 200)"><text x="220" y="185" text-anchor="middle" font-size="58" fill="#b83232">המכונה</text><text x="220" y="255" text-anchor="middle" font-size="58" fill="#b83232">לא תקינה</text></g></g>'))};
+const jobs='<div style="position:absolute;left:1190px;top:0;width:206px;height:58px;background:#1d3f93;color:#fff;border-radius:0 0 8px 8px;font:500 26px/54px Heebo,Arial;text-align:center;direction:rtl">רש\' עבודות</div>';
 const booklet='<svg id="bk" viewBox="0 0 480 430"><path d="M60 40 380 20v370L60 400z" fill="#c9d3e6"/><path d="M40 34 380 14v374L40 396z" fill="#fff" stroke="#0d1b3a" stroke-width="5"/><path d="M380 14c26 4 34 14 34 22v336c0 8-10 14-34 16z" fill="#0091bf" stroke="#0d1b3a" stroke-width="5"/><path d="M397 90v44M397 270v44" stroke="#ffd23f" stroke-width="9" stroke-linecap="round"/><text x="210" y="215" font-family="Heebo,Arial" font-weight="800" font-size="72" text-anchor="middle" fill="#0d1b3a">חוברת</text></svg>';
+const pdot='<div class="dot" style="left:664px;top:604px"></div>';
 const trayR=[630,560,325,355];
 const bks=c=>`<svg class="${c}" viewBox="0 0 1600 938" style="position:absolute;inset:0;width:1600px;height:938px">${Array.from({length:10},(_,j)=>`<g style="animation-delay:${c=='st'?j*.16:0}s"><path d="M600 ${690-j*22}l70-190h430l30 190z" fill="${j%2?'#f4f7fb':'#fff'}" stroke="#0b4f7c" stroke-width="4" stroke-linejoin="round"/><path d="M1100 ${500-j*22}l30 190" stroke="#f2b63d" stroke-width="9"/></g>`).join('')}</svg>`;
 const stack=bks('st')+'<b class="ten">10</b>',gone=bks('go')+'<b class="ten zero">0</b>';
@@ -151,95 +223,137 @@ const pages='<div class="pg" style="left:220px"></div><div class="pg" style="lef
 // t=כיתוב, v=מה שמוקרא (אם שונה), s=מסך, r=מסגרות, tap=לחיצה, z=זום
 const C=[
 {n:'צילום רגיל',k:[
- {s:'copy',t:'מניחים את הדפים במדפסת. על המסך כתוב: מוכן להעתקה.',r:['hd'],x:pages},
- {s:'copy',t:'קודם מצלמים עותק אחד לבדיקה: לוחצים התחל.',r:['st'],tap:1,x:outp},
- {s:'copy',t:'יצא טוב? מקלידים בלוח הספרות כמה עותקים חסרים. טעיתם? לוחצים C.',r:['cnt'],z:1.7,x:pages+n29},
- {s:'copy',t:'לוחצים שוב התחל, וכל השאר יוצאים.',r:['st'],tap:1,x:outp+n29}],
- q:{t:'צריך 30 עותקים לכיתה. מה עושים?',s:'copy',x:outp+n29,o:['מקלידים 30, לוחצים התחל ובודקים בסוף','מצלמים עותק אחד, בודקים, ואז מצלמים עוד 29','מקלידים 29, לוחצים איפוס ובודקים את המסך'],a:1,h:'קודם עותק אחד. אם משהו לא יצא טוב, לא מבזבזים 30 דפים.'}},
-{n:'דו-צדדי והידוק',k:[
- {s:'copy',t:'השורה הזאת קובעת איך ייראה הצילום.',r:['row']},
- {s:'copy',t:'דו-צדדי: כאן בוחרים לצלם על שני צדי הדף.',r:['dup'],z:1.5},
- {s:'copy',t:'גימור: כאן בוחרים להדק את הדפים בסיכה.',r:['fin'],z:1.5},
- {s:'copy',t:'איפוס מחזיר את כל ההגדרות למצב הרגיל.',r:['rs'],z:1.3}],
- q:{t:'רוצים שהדפים ייצאו מהודקים בסיכה. איפה לוחצים?',s:'copy',b:[['סוג מקור',[8,618,162,150]],['צבע',[180,618,162,150]],['צפיפות',[352,618,160,150]],['נייר',[524,618,158,150]],['זום',[692,618,156,150]],['דו-צדדי',[858,618,158,150]],['גימור',[1026,618,160,150],1],['הידוק למעלה משמאל',R.qs,1],['יישום',R.ap],['איפוס',R.rs],['התחל',R.st]],h:'חפשו את הכפתור עם ציור של שדכן.'}},
+ {s:'copy',t:'מניחים את הדפים במדפסת. על המסך מופיע: מוכן להעתקה.',r:['hd'],x:pages},
+ {s:'copy',t:'קודם מצלמים עותק אחד לבדיקה. לוחצים על התחל.',r:['st'],tap:1,x:outp},
+ {s:'copy',t:'יצא טוב? מקלידים כמה עותקים נוספים צריך. טעיתם? לוחצים על C ומקלידים שוב.',v:'יצא טוב? מקלידים כמה עותקים נוספים צריך. טעיתם? לוחצים על סי ומקלידים שוב.',r:['cnt'],z:1.7,x:pages+n29},
+ {s:'copy',t:'לוחצים שוב על התחל, ושאר העותקים יוצאים.',r:['st'],tap:1,x:outp+n29}],
+ q:{t:'צריכים 30 עותקים לכיתה. מה עושים?',v:'צריכים שלושים עותקים לכיתה. מה עושים?',s:'copy',x:outp+n29,o:['מקלידים 30, לוחצים על התחל ובודקים בסוף','מצלמים עותק אחד, בודקים, ואז מצלמים עוד 29','מקלידים 29, לוחצים על איפוס ומניחים דפים'],a:1,h:'מתחילים בעותק אחד. כך, אם משהו לא יצא טוב, לא מבזבזים 30 דפים.'}},
+{n:'הנקודה הצהובה',k:[
+ {s:'copy',t:'השורה הזאת קובעת איך ייצא הצילום. מיד נעבור על כל הכפתורים.',r:['row']},
+ {s:'copy',t:'נקודה צהובה בפינת הכפתור אומרת שההגדרה הזאת שונתה.',r:[[290,602,64,64]],z:2.2},
+ {s:'copy',t:'למשל, אם מישהו בחר מגש נייר, תופיע נקודה צהובה גם על הכפתור נייר.',r:[TB[3]],z:1.7,x:pdot},
+ {s:'copy',t:'לכן, לפני שמתחילים, לוחצים על איפוס וחוזרים להגדרות הרגילות.',r:['rs'],z:1.3,tap:1}],
+ q:{t:'מה המשמעות של נקודה צהובה על כפתור?',s:'copy',x:pdot,o:['נגמר הנייר במגש','ההגדרה הזאת שונתה','הכפתור לא עובד'],a:1,h:'הנקודה מופיעה כשמשנים הגדרה.'}},
+{n:'מקור וצבע',k:[
+ {s:'copy',m:'orig',t:'סוג מקור: מה יש בדף שמצלמים. לרוב הדפים מתאים טקסט ותמונה.',r:[M.oM],z:1.25},
+ {s:'copy',m:'orig',t:'בדף יש רק טקסט? בוחרים טקסט. הדף עצמו הוא צילום? בוחרים נייר מועתק.',r:[M.oT,M.oC],z:1.25},
+ {s:'copy',m:'color',t:'צבע: לדפים רגילים בוחרים שחור, ולדפים צבעוניים בוחרים צבע מלא.',r:[M.cB,M.cF],z:1.25},
+ {s:'copy',m:'color',t:'בצבע אוטומטי המדפסת מחליטה לבד, לפי הדף שמצלמים.',r:[M.cA],z:1.25},
+ {s:'copy',m:'dens',t:'צפיפות: עד כמה הצילום יהיה כהה. יצא בהיר מדי? בוחרים ריבוע כהה יותר ולוחצים על אישור.',r:[[916,350,452,112],M.ok],z:1.15}],
+ q:{t:'הצילום יצא בהיר מדי. על איזה כפתור לוחצים?',s:'copy',b:[['סוג מקור',TB[0]],['צבע',TB[1]],['צפיפות',TB[2],1],['נייר',TB[3]],['זום',TB[4]],['דו-צדדי',TB[5]],['גימור',TB[6]],['יישום',R.ap],['איפוס',R.rs],['התחל',R.st]],h:'חפשו את הכפתור עם פסים מבהיר לכהה.'}},
+{n:'נייר וזום',k:[
+ {s:'copy',m:'paper',t:'נייר: מאיזה מגש המדפסת תיקח דפים. במגש 3 יש A4, ובמגש 2 יש A3.',v:'נייר: מאיזה מגש המדפסת תיקח דפים. במגש שלוש יש איי ארבע, ובמגש שתיים יש איי שלוש.',r:[M.p3,M.p2],z:1.25},
+ {s:'copy',m:'paper',t:'אוטומטי: המדפסת בוחרת את המגש לבד. ידני: המגש הפתוח שבצד המדפסת.',r:[M.pA,M.pH],z:1.25},
+ {s:'copy',m:'zoom',t:'זום: 100% שומר על הגודל המקורי.',v:'זום: מאה אחוז שומר על הגודל המקורי.',r:[M.z(4)],z:1.2},
+ {s:'copy',m:'zoom',t:'כדי להקטין דף A3 לגודל A4, בוחרים 70.7%.',v:'כדי להקטין דף איי שלוש לגודל איי ארבע, בוחרים שבעים נקודה שבע אחוז.',r:[M.z(1)],z:1.3},
+ {s:'copy',m:'zoom',t:'כדי להגדיל דף A4 לגודל A3, בוחרים 141.4%, ובכפתור נייר בוחרים את מגש 2.',v:'כדי להגדיל דף איי ארבע לגודל איי שלוש, בוחרים מאה ארבעים ואחת נקודה ארבע אחוז, ובכפתור נייר בוחרים את מגש שתיים.',r:[M.z(7)],z:1.3}],
+ q:{t:'רוצים להגדיל דף A4 לגודל A3. על מה לוחצים?',v:'רוצים להגדיל דף איי ארבע לגודל איי שלוש. על מה לוחצים?',s:'copy',m:'zoom',f:[42,250,1090,260],z:1.4,b:['50%','70.7%, מ-A3 ל-A4','81.6%, מ-B4 ל-A4','86.6%, מ-A4 ל-B5','100%','115.4%, מ-B4 ל-A3','122.4%, מ-A4 ל-B4','141.4%, מ-A4 ל-A3','200%'].map((t,i)=>[t,M.z(i),i==7]),h:'חפשו את הכפתור שכתוב בו A4, חץ, A3.',w:{1:'זה ההפך: מקטין מ-A3 ל-A4.',8:'200% גדול מדי. חפשו את הכפתור שכתוב בו A4, חץ, A3.'}}},
+{n:'דו-צדדי ושילוב',k:[
+ {s:'copy',m:'dup',t:'דו-צדדי: כאן בוחרים איך הדפים מודפסים עכשיו, ואיך הם ייצאו.',r:[[34,140,372,400]],z:1.2},
+ {s:'copy',m:'dup',t:'חד-צדדי לדו-צדדי: דפים שמודפסים מצד אחד יוצאים משני הצדדים, וכך חוסכים נייר.',r:[M.d(1)],z:1.4},
+ {s:'copy',m:'dup',t:'הדפים כבר מודפסים משני הצדדים? בוחרים באפשרות התחתונה: דו-צדדי לדו-צדדי.',r:[M.d(3)],z:1.4},
+ {s:'copy',m:'dup',t:'שלב: כמה עמודים מכניסים לדף אחד. אפשר שניים, ארבעה או שמונה.',v:'שַׁלֵּב: כמה עמודים מכניסים לדף אחד. אפשר שניים, ארבעה או שמונה.',r:[[846,238,258,298]],z:1.3}],
+ q:{t:'הדפים מודפסים מצד אחד, ורוצים לצלם אותם דו-צדדי. על מה לוחצים?',s:'copy',m:'dup',f:[34,140,700,400],z:1.45,b:[['חד צדדי לחד צדדי',M.d(0)],['חד צדדי לדו צדדי',M.d(1),1],['דו צדדי לחד צדדי',M.d(2)],['2 צד ל-2 צד',M.d(3)]],h:'המקור חד-צדדי, והתוצאה דו-צדדית.'}},
+{n:'גימור',k:[
+ {s:'copy',m:'fin',t:'גימור: מה המדפסת עושה עם הדפים בסוף. פינה: סיכה אחת בפינת הדף.',r:[M.s(1)],z:1.35},
+ {s:'copy',m:'fin',t:'מיקום 2: שתי סיכות בצד הדף.',v:'מיקום שתיים: שתי סיכות בצד הדף.',r:[M.s(2)],z:1.35},
+ {s:'copy',m:'fin',t:'מיון: כל עותק יוצא מסודר, עמוד 1 ואחריו עמוד 2.',v:'מיון: כל עותק יוצא מסודר, עמוד אחד ואחריו עמוד שתיים.',r:[M.f(2)],z:1.35},
+ {s:'copy',m:'fin',t:'קבוצה: קודם יוצאים כל העותקים של עמוד 1, ואחר כך כל העותקים של עמוד 2.',v:'קבוצה: קודם יוצאים כל העותקים של עמוד אחד, ואחר כך כל העותקים של עמוד שתיים.',r:[M.f(1)],z:1.35},
+ {s:'copy',m:'fin',t:'כשמסיימים, לוחצים על אישור.',r:[M.ok],z:1.3,tap:1}],
+ q:{t:'רוצים סיכה אחת בפינה של כל מבחן. על מה לוחצים?',s:'copy',m:'fin',f:[34,140,1050,400],z:1.35,b:[['אוטומטי',M.f(0)],['קבוצה',M.f(1)],['מיון',M.f(2)],['היסט',[45,456,350,78]],['הידוק כבוי',M.s(0)],['פינה',M.s(1),1],['מיקום 2',M.s(2)]],h:'מתחת לכותרת הידוק, חפשו ציור של סיכה אחת.',w:{6:'כאן מקבלים שתי סיכות. חפשו את הציור עם סיכה אחת.'}}},
 {n:'פתיחת חוברת',k:[
  {s:'copy',t:'רוצים חוברת מקופלת ומהודקת? מתחילים במסך ההעתקה.',r:[],x:booklet},
  {s:'copy',t:'לוחצים על יישום, למטה בצד ימין.',r:['ap'],z:1.5,tap:1},
- {s:'app',t:'נפתח מסך חדש. מתחת למילה פריסה לוחצים על חוברת.',r:['bk'],z:1.5,tap:1}],
- q:{t:'איפה לוחצים כדי להתחיל להכין חוברת?',s:'copy',b:[['סוג מקור',[8,618,162,150]],['צבע',[180,618,162,150]],['צפיפות',[352,618,160,150]],['נייר',[524,618,158,150]],['זום',[692,618,156,150]],['דו-צדדי',[858,618,158,150]],['גימור',[1026,618,160,150]],['הידוק למעלה משמאל',R.qs],['יישום',R.ap,1],['איפוס',R.rs],['התחל',R.st]],h:'הכפתור קטן ונמצא למטה בצד ימין, מעל התחל.'}},
+ {s:'app',t:'במסך שנפתח, מתחת לכותרת פריסה, לוחצים על חוברת.',r:['bk'],z:1.5,tap:1}],
+ q:{t:'על מה לוחצים כדי להתחיל להכין חוברת?',s:'copy',b:[['סוג מקור',[8,618,162,150]],['צבע',[180,618,162,150]],['צפיפות',[352,618,160,150]],['נייר',[524,618,158,150]],['זום',[692,618,156,150]],['דו-צדדי',[858,618,158,150]],['גימור',[1026,618,160,150]],['הידוק למעלה משמאל',R.qs],['יישום',R.ap,1],['איפוס',R.rs],['התחל',R.st]],h:'הכפתור קטן ונמצא למטה בצד ימין, מעל התחל.'}},
 {n:'הגדרות חוברת',k:[
- {s:'off',t:'לוחצים על דולק, וההגדרות נפתחות.',r:['on'],z:1.5,tap:1},
+ {s:'off',t:'לוחצים על דולק כדי להפעיל את הגדרות החוברת.',r:['on'],z:1.5,tap:1},
  {s:'book',t:'לחוברת בעברית בוחרים כריכה ימנית.',r:['ri'],z:1.4,tap:1},
  {s:'book',t:'בוחרים הידוק במרכז וקיפול.',r:['ce'],z:1.4,tap:1},
- {s:'book',t:'לוחצים על נייר ובוחרים A3 ממגש 2.',r:['pa'],z:1.4,tap:1},
- {s:'booka3',t:'לוחצים אישור, ואז התחל.',r:['ok','st'],z:1.2,tap:1}],
+ {s:'book',t:'לוחצים על נייר ובוחרים A3 ממגש 2.',v:'לוחצים על נייר ובוחרים איי שלוש ממגש שתיים.',r:['pa'],z:1.4,tap:1},
+ {s:'booka3',t:'לוחצים על אישור, ואז על התחל.',r:['ok','st'],z:1.2,tap:1}],
  q:{t:'איזה נייר בוחרים לחוברת?',o:['A4 ממגש 2','A3 ממגש 2','A5 ממגש 2'],a:1,s:'book',h:'את הדף מקפלים באמצע, ולכן צריך דף גדול יותר.'}},
 {n:'איסוף חוברות',k:[
- {s:'tray1',t:'החוברות יוצאות בצד המדפסת, במגש התחתון.',r:[trayR],z:1.2},
- {s:'tray2',t:'אחרי 10 חוברות המדפסת עוצרת.',v:'אחרי עשר חוברות המדפסת עוצרת.',r:[],x:stack},
- {s:'tray2',t:'מוציאים את 10 החוברות, והיא ממשיכה להדפיס.',v:'מוציאים את עשר החוברות, והיא ממשיכה להדפיס.',r:[],x:gone},
+ {s:'tray1',t:'החוברות יוצאות למגש התחתון שבצד המדפסת.',r:[trayR],z:1.2},
+ {s:'tray2',t:'אחרי 10 חוברות המדפסת נעצרת.',v:'אחרי עשר חוברות המדפסת נעצרת.',r:[],x:stack},
+ {s:'tray2',t:'מוציאים את 10 החוברות, וההדפסה ממשיכה.',v:'מוציאים את עשר החוברות, וההדפסה ממשיכה.',r:[],x:gone},
  {s:'tray1',t:'לכן נשארים ליד המדפסת עד שכל החוברות מוכנות.',r:[trayR]}],
- q:{t:'רוצים 30 חוברות, והמדפסת עצרה אחרי 10. מה עושים?',v:'רוצים שלושים חוברות, והמדפסת עצרה אחרי עשר. מה עושים?',s:'tray2',x:stack,o:['מכבים את המדפסת ומדליקים אותה שוב','מוציאים את 10 החוברות מהמגש התחתון','לוחצים שוב על התחל ומחכים עוד קצת'],a:1,h:'המגש התחתון מלא. המדפסת מחכה שיפנו אותו.'}},
+ q:{t:'צריכים 30 חוברות, והמדפסת נעצרה אחרי 10. מה עושים?',v:'צריכים שלושים חוברות, והמדפסת נעצרה אחרי עשר. מה עושים?',s:'tray2',x:stack,o:['מכבים את המדפסת ומדליקים אותה שוב','מוציאים את 10 החוברות מהמגש התחתון','לוחצים שוב על התחל ומחכים עוד קצת'],a:1,h:'המגש התחתון מלא, והמדפסת מחכה שתפנו אותו.'}},
 {n:'בחירת מדפסת',k:[
- {s:'ms',p:4,t:'במחשב: ב-Word לוחצים קובץ ואז הדפס.',v:'במחשב: בוורד לוחצים קובץ ואז הדפס.',r:['fi'],tap:1},
+ {s:'ms',p:4,t:'במחשב, בתוכנת Word, לוחצים על קובץ ואז על הדפס.',v:'במחשב, בתוכנת וורד, לוחצים על קובץ ואז על הדפס.',r:['fi'],tap:1},
  {s:'ms',p:4,t:'לוחצים על שם המדפסת כדי לפתוח את הרשימה.',r:['sel'],z:1.3,tap:1},
- {s:'ms',p:4,l:1,t:'שחור לבן לדפים רגילים, מדפסת צבע חדשה לצבע, ומדפסת חוברות לחוברות.',r:[li(4),li(5),li(6),li(9)],z:1.3},
- {s:'ms',p:4,l:1,t:'יש שתי מדפסות חוברות: A3 לחוברת גדולה, A4 לחוברת קטנה.',r:[li(4),li(5)],z:1.4},
- {s:'ms',p:4,l:1,t:'כתוב שגיאה או לא מקוון? לא בוחרים במדפסת הזאת.',r:[li(7),li(8)],z:1.4}],
- q:{t:'מדפיסים מבחן בשחור-לבן. באיזו מדפסת בוחרים?',s:'ms',p:4,l:1,f:[784,380,512,548],z:1.6,b:LI.map(([a],i)=>[a,li(i),i==9]),h:'חפשו מדפסת בשחור-לבן שכתוב מתחתיה מוכן.',w:{7:'השם מתאים, אבל כתוב שם שגיאה. חפשו מדפסת שכתוב מתחתיה מוכן.'}}},
+ {s:'ms',p:4,l:1,t:'לדפים רגילים בוחרים שחור לבן, לצבע בוחרים מדפסת צבע חדשה, ולחוברות בוחרים מדפסת חוברות.',r:[li(4),li(5),li(6),li(9)],z:1.3},
+ {s:'ms',p:4,l:1,t:'לחוברות יש שתי מדפסות: A3 לחוברת גדולה, ו-A4 לחוברת קטנה.',v:'לחוברות יש שתי מדפסות: איי שלוש לחוברת גדולה, ואיי ארבע לחוברת קטנה.',r:[li(4),li(5)],z:1.4},
+ {s:'ms',p:4,l:1,t:'מתחת לשם כתוב שגיאה או לא מקוון? בוחרים מדפסת אחרת.',r:[li(7),li(8)],z:1.4}],
+ q:{t:'רוצים להדפיס מבחן בשחור-לבן. באיזו מדפסת בוחרים?',s:'ms',p:4,l:1,f:[784,380,512,548],z:1.6,b:LI.map(([a],i)=>[a,li(i),i==9]),h:'חפשו מדפסת בשחור-לבן שכתוב מתחתיה מוכן.',w:{7:'השם מתאים, אבל כתוב שם שגיאה. חפשו מדפסת שכתוב מתחתיה מוכן.'}}},
 {n:'הדפסה',k:[
- {s:'ms',p:9,t:'בודקים שמופיע שם המדפסת הנכון.',r:['sel'],z:1.3},
- {s:'ms',p:9,t:'כאן קובעים אם להדפיס על צד אחד או על שני צדדים.',r:[se(1)],z:1.3},
+ {s:'ms',p:9,t:'בודקים שמופיע השם של המדפסת הנכונה.',r:['sel'],z:1.3},
+ {s:'ms',p:9,t:'כאן בוחרים אם להדפיס על צד אחד או על שני הצדדים.',r:[se(1)],z:1.3},
  {s:'ms',p:9,t:'משאירים עותק אחד לבדיקה.',r:['cop'],z:1.4},
- {s:'ms',p:9,t:'לוחצים הדפס.',r:['prb'],z:1.3,tap:1}],
- q:{t:'רוצים לחסוך נייר ולהדפיס על שני צדי הדף. איפה לוחצים?',s:'ms',p:9,f:[800,60,490,520],z:1.45,b:[['הדפס',R.prb],['עותקים',R.cop],['מדפסת',R.sel],...SE.map(([a],i)=>[a,se(i),i==1])],h:'חפשו תחת הגדרות את השורה עם המילה צדדים.'}},
+ {s:'ms',p:9,t:'לוחצים על הדפס.',r:['prb'],z:1.3,tap:1}],
+ q:{t:'רוצים לחסוך נייר ולהדפיס על שני צדי הדף. על מה לוחצים?',s:'ms',p:9,f:[800,60,490,520],z:1.45,b:[['הדפס',R.prb],['עותקים',R.cop],['מדפסת',R.sel],...SE.map(([a],i)=>[a,se(i),i==1])],h:'מתחת לכותרת הגדרות, חפשו את השורה עם המילה צדדים.'}},
 {n:'קוד ובדיקה',k:[
- {s:'ms',p:9,d:1,t:'אחרי שלוחצים הדפס נפתח חלון. צריך להקליד בו את הקוד שלכם.',v:'אחרי שלוחצים הדפס, נפתח חלון. צריך להקליד בו את הקוד שלכם.',r:[]},
+ {s:'ms',p:9,d:1,t:'אחרי שלוחצים על הדפס נפתח חלון, ובו מקלידים את הקוד שלכם.',r:[]},
  {s:'ms',p:9,d:2,t:'מקלידים את הקוד בצד ימין, בשדה Password.',v:'מקלידים את הקוד בצד ימין, בשדה פסוורד.',r:[dl(258,124,137,24)],z:1.5},
- {s:'ms',p:9,d:2,t:'השדה Department Name נשאר ריק.',v:'השדה דיפארטמנט ניים נשאר ריק.',r:[dl(258,79,137,22)],z:1.5},
- {s:'ms',p:9,d:2,t:'לוחצים OK, והולכים לבדוק את הדף במדפסת.',v:'לוחצים אוקיי, והולכים לבדוק את הדף במדפסת.',r:[dl(190,427,73,21)],z:1.3,tap:1},
- {s:'ms',p:9,c:29,t:'יצא טוב? מדפיסים שוב, הפעם את כל העותקים שחסרים.',r:['cop','prb'],z:1.4}],
- q:{t:'איפה מקלידים את הקוד?',s:'ms',p:9,d:1,f:dl(20,40,409,280),z:1.6,b:[['Department Name',dl(258,79,137,22)],['Password, צד ימין',dl(258,124,137,24),1],['User Name',dl(58,133,137,21)],['Password, צד שמאל',dl(58,179,137,21)],['Server Setting',dl(25,217,147,20)],['Verify',dl(290,290,132,22)]],h:'חפשו בצד ימין את השדה שמתחת למילה Password.',w:{0:'השדה הזה נשאר ריק. הקוד הולך בשדה שמתחתיו.',3:'השדה הזה אפור ולא פעיל. חפשו את Password בצד ימין.'}}}
+ {s:'ms',p:9,d:2,t:'את השדה Department Name משאירים ריק.',v:'את השדה דיפארטמנט ניים משאירים ריק.',r:[dl(258,79,137,22)],z:1.5},
+ {s:'ms',p:9,d:2,t:'לוחצים על OK והולכים למדפסת לבדוק את הדף.',v:'לוחצים על אוקיי והולכים למדפסת לבדוק את הדף.',r:[dl(190,427,73,21)],z:1.3,tap:1},
+ {s:'ms',p:9,c:29,t:'יצא טוב? מדפיסים שוב, והפעם את שאר העותקים.',r:['cop','prb'],z:1.4}],
+ q:{t:'איפה מקלידים את הקוד?',s:'ms',p:9,d:1,f:dl(20,40,409,280),z:1.6,b:[['Department Name',dl(258,79,137,22)],['Password, צד ימין',dl(258,124,137,24),1],['User Name',dl(58,133,137,21)],['Password, צד שמאל',dl(58,179,137,21)],['Server Setting',dl(25,217,147,20)],['Verify',dl(290,290,132,22)]],h:'חפשו בצד ימין את השדה שמתחת למילה Password.',w:{0:'השדה הזה נשאר ריק. הקוד הולך בשדה שמתחתיו.',3:'השדה הזה אפור ולא פעיל. חפשו את Password בצד ימין.'}}},
+{n:'מילוי נייר',k:[
+ {s:'sc',g:'fill',t:'נגמר הנייר? ממלאים תמיד את כל המגירה.',r:[]},
+ {s:'sc',g:'whole',t:'לא פותחים חבילה ומוציאים כמה דפים. מכניסים למגירה את כל החבילה.',r:[]},
+ {s:'sc',g:'pile',t:'שומרים על ערימת החבילות מסודרת.',r:[]},
+ {s:'sc',g:'box',t:'מורידים מלמעלה ארגז שלם בכל פעם, ולא חבילות בודדות.',r:[]}],
+ q:{t:'צריך למלא נייר במדפסת. מה עושים?',s:'sc',g:'mc',o:['מכניסים את כל החבילה, עד שהמגירה מלאה','מכניסים כמה דפים, בדיוק כמה שצריך עכשיו','מכניסים חצי חבילה ומשאירים את השאר ליד'],a:0,h:'ממלאים תמיד את כל המגירה, ולא משאירים חבילות פתוחות.'}},
+{n:'תקלות',k:[
+ {s:'copy',t:'ההדפסה לא יצאה, מכל סיבה שהיא? קודם מוודאים שהיא בוטלה.',r:[[1190,0,206,58]],z:1.5,x:jobs},
+ {s:'copy',t:'אחר כך מאפסים את המכונה.',r:['rs'],z:1.3,tap:1},
+ {s:'sc',g:'jam',t:'המכונה נתקעה? פועלים לפי ההוראות, ובעדינות.',r:[]},
+ {s:'sc',g:'tell',t:'הבעיה לא נפתרה? מעדכנים את הרב שמריהו ומבטלים את כל ההדפסות.',r:[]},
+ {s:'sc',g:'sign',t:'לוקחים דף, כותבים שהמכונה לא תקינה ומשאירים אותו עליה, כדי שמורים אחרים לא ייתקעו.',r:[]}],
+ q:{t:'המכונה נתקעה, ולא הצלחתם לפתור את הבעיה. מה עושים?',s:'sc',g:'jam',o:['שולחים את ההדפסה שוב, עד שהיא יוצאת','משאירים הכול כמו שהוא והולכים למדפסת אחרת','מעדכנים את הרב שמריהו, מבטלים את ההדפסות ומשאירים שלט'],a:2,h:'חשוב שיידעו על התקלה, ושמורים אחרים לא ייתקעו גם הם.'}}
 ];
 let i=0,k=0,run=0,playing=false,voice=null,vOn=true,mode='start',first=C.map(()=>null),max=0,cur=null;
 let who='',tid='';
-try{const d=JSON.parse(sessionStorage.pr4||'null');if(d&&d.max<C.length){max=i=d.max;first=d.first;who=d.who||'';tid=d.tid||''}}catch(e){}
-const save=()=>{try{sessionStorage.pr4=JSON.stringify({max,first,who,tid})}catch(e){}};
+try{const d=JSON.parse(sessionStorage.pr6||'null');if(d&&d.max<C.length){max=i=d.max;first=d.first;who=d.who||'';tid=d.tid||''}}catch(e){}
+const save=()=>{try{sessionStorage.pr6=JSON.stringify({max,first,who,tid})}catch(e){}};
 const rc=r=>typeof r=='string'?R[r]:r;
 const cam=(b,z=1)=>{const w=$('st').clientWidth,q=w/1600;let x=0,y=0;if(b&&z>1){x=Math.min(Math.max(b[0]+b[2]/2-800/z,0),1600-1600/z);y=Math.min(Math.max(b[1]+b[3]/2-469/z,0),938-938/z)}$('wd').style.transform=`scale(${q*z}) translate(${-x}px,${-y}px)`};
 const show=o=>{cur=o;for(const s of['copy','app','off','book','booka3','tray1','tray2'])$('s-'+s).classList.toggle('on',o.s==s);$('ms').classList.toggle('on',o.s=='ms');
- $('ls').classList.toggle('on',!!o.l);$('dg').classList.toggle('on',!!o.d);$('cd').textContent=o.d==2?'●●●●':'';$('pn').textContent=LI[o.p||4][0];$('cn').textContent=o.c||1;
+ $('ls').classList.toggle('on',!!o.l);$('dg').classList.toggle('on',!!o.d);$('sc').style.opacity=o.s=='sc'?1:0;if(o.s=='sc'&&$('sc').dataset.k!==o.g){$('sc').dataset.k=o.g;$('sc').innerHTML=SC[o.g]()}else if(o.s!='sc')$('sc').dataset.k='';
+ if($('pp').dataset.k!==(o.m||'')){$('pp').dataset.k=o.m||'';$('pp').innerHTML=o.m?PP[o.m]():''}$('cd').textContent=o.d==2?'●●●●':'';$('pn').textContent=LI[o.p||4][0];$('cn').textContent=o.c||1;
  if($('ex').dataset.x!==(o.x||'')){$('ex').dataset.x=o.x||'';$('ex').innerHTML=o.x||''}
- const r=(o.r||[]).map(rc);$('rg').innerHTML=r.map(a=>`<i style="${px([a[0]-8,a[1]-8,a[2]+16,a[3]+16])}"></i>`).join('');
+ const r=(o.r||[]).map(rc);$('rg').className=o.m?'mn':'';$('rg').innerHTML=r.map(a=>`<i style="${px([a[0]-8,a[1]-8,a[2]+16,a[3]+16])}"></i>`).join('');
  const u=r.length?[Math.min(...r.map(a=>a[0])),Math.min(...r.map(a=>a[1]))]:null;
  if(u){u[2]=Math.max(...r.map(a=>a[0]+a[2]))-u[0];u[3]=Math.max(...r.map(a=>a[1]+a[3]))-u[1]}
  cam(o.f||u,o.z);const t=$('tp');t.className='';if(o.tap&&r.length){const a=r[r.length-1];t.style.cssText=`left:${a[0]+a[2]/2}px;top:${a[1]+a[3]/2}px;--d:${Math.max(1200,len(o)-1500)}ms`;void t.offsetWidth;t.className='go'}};
-const DUR={"0-0":4.92,"0-1":4.0,"0-2":6.32,"0-3":3.21,"0-q":2.95,"1-0":2.89,"1-1":3.71,"1-2":3.26,"1-3":2.97,"1-q":3.75,"2-0":4.3,"2-1":3.03,"2-2":4.36,"2-q":2.63,"3-0":3.14,"3-1":3.09,"3-2":2.62,"3-3":4.02,"3-4":2.42,"3-q":2.02,"4-0":3.28,"4-1":2.85,"4-2":3.12,"4-3":3.8,"4-q":4.22,"5-0":4.44,"5-1":3.24,"5-2":5.95,"5-q":4.54,"6-0":3.34,"6-1":3.8,"6-2":2.47,"6-3":1.88,"6-q":5.27,"7-0":5.63,"7-1":4.16,"7-2":3.37,"7-3":3.92,"7-4":4.99,"7-q":1.64,"5-4":5.53};
-const REC=true; // true: מנגן את הקריינות מתיקיית audio2
+const DUR={"0-0":4.73,"0-1":4.26,"0-2":7.16,"0-3":3.79,"0-q":3.56,"1-0":4.67,"1-1":4.23,"1-2":5.27,"1-3":5.61,"1-q":2.86,"2-0":5.6,"2-1":6.36,"2-2":6.08,"2-3":4.61,"2-4":8.13,"2-q":3.53,"3-0":9.07,"3-1":6.73,"3-2":3.55,"3-3":5.47,"3-4":8.64,"3-q":4.22,"4-0":4.9,"4-1":6.49,"4-2":5.92,"4-3":5.87,"4-q":5.15,"5-0":6.07,"5-1":2.7,"5-2":4.69,"5-3":5.79,"5-4":1.89,"5-q":3.85,"12-0":3.43,"12-1":4.9,"12-2":2.48,"12-3":4.22,"12-q":2.85,"13-0":4.56,"13-1":2.18,"13-2":4.33,"13-3":5.68,"13-4":6.73,"13-q":4.69,"6-0":4.31,"6-1":2.82,"6-2":4.88,"6-q":2.59,"7-0":3.53,"7-1":2.83,"7-2":2.72,"7-3":3.74,"7-4":2.75,"7-q":1.87,"8-0":3.31,"8-1":2.88,"8-2":3.16,"8-3":3.51,"8-q":4.98,"9-0":4.43,"9-1":2.99,"9-2":8.24,"9-3":5.5,"9-4":4.93,"9-q":3.96,"10-0":2.6,"10-1":3.71,"10-2":1.92,"10-3":1.58,"10-q":4.43,"11-0":5.17,"11-1":3.41,"11-2":3.43,"11-3":3.46,"11-4":4.07,"11-q":1.29};
+const REC=true; // true: מנגן את הקריינות מתיקיית voice
 const len=o=>REC&&vOn&&DUR[i+'-'+k]?Math.max(2900,DUR[i+'-'+k]*1000+250):Math.max(3300,o.t.length*72);
 // קריינות: קובץ לכל משפט, audio/<קטע>-<משפט>.mp3
 const au=new Audio();au.preload='auto';
 const line=key=>{const [c,n]=key.split('-');const o=n=='q'?C[c].q:C[c].k[n];return o.v||o.t};
 const speak=key=>new Promise(res=>{if(!vOn||(REC?!DUR[key]:!voice))return res();const fin=()=>{clearTimeout(t);res()};const t=setTimeout(fin,REC?DUR[key]*1000+6000:line(key).length*150+5000);
- if(REC){au.onended=au.onerror=fin;au.src=(window.AUD&&AUD[key])||'audio2/'+key+'.mp3';au.play().catch(fin);return}
+ if(REC){au.onended=au.onerror=fin;au.src=(window.AUD&&AUD[key])||'voice/'+key+'.mp3';au.play().catch(fin);return}
  const u=new SpeechSynthesisUtterance(line(key));u.voice=voice;u.lang=voice.lang;u.rate=.95;u.onend=u.onerror=fin;window._u=u;speechSynthesis.cancel();speechSynthesis.speak(u)});
 const quiet=()=>{au.pause();try{speechSynthesis.cancel()}catch(e){}};
 const hush=()=>{run++;au.onended=au.onerror=null;quiet()};
-const chaps=()=>{$('now').textContent=mode=='end'?'':`קטע ${i+1} מתוך ${C.length}: ${C[i].n}`;$('ch').innerHTML=C.map((c,j)=>`<li style="--c:${['#0b4f7c','#4c6d67','#8e8c55','#d0a645','#f2b63d','#d6be5e','#b9c77f','#8cc490'][j]}"><button data-j="${j}" aria-label="${c.n}" ${j>max?'disabled':''} ${j==i&&mode!='end'?'aria-current="step"':''}><i><b style="width:${j<max?100:j==i&&mode!='end'?(mode=='ask'?92:k/c.k.length*90):0}%"></b></i><span>${c.n}</span></button></li>`).join('')};
+const hue=j=>{const t=j/(C.length-1),[a,b,u]=t<.55?[[11,79,124],[242,182,61],t/.55]:[[242,182,61],[140,196,144],(t-.55)/.45];return`rgb(${a.map((v,k)=>Math.round(v+(b[k]-v)*u))})`};
+const chaps=()=>{$('now').textContent=mode=='end'?'':`קטע ${i+1} מתוך ${C.length}: ${C[i].n}`;$('ch').innerHTML=C.map((c,j)=>`<li style="--c:${hue(j)}"><button data-j="${j}" aria-label="${c.n}" ${j>max?'disabled':''} ${j==i&&mode!='end'?'aria-current="step"':''}><i><b style="width:${j<max?100:j==i&&mode!='end'?(mode=='ask'?92:k/c.k.length*90):0}%"></b></i><span>${c.n}</span></button></li>`).join('')};
 const step=async()=>{const id=++run,o=C[i].k[k];mode='play';$('st').classList.remove('sm');$('nm').hidden=true;$('ch').hidden=$('now').hidden=false;$('st').hidden=$('lo').hidden=$('pl').hidden=false;$('qu').hidden=$('en').hidden=true;$('hs').innerHTML='';
  $('cp').textContent=o.t;$('bp').textContent='השהיה';playing=true;show(o);chaps();
  await Promise.all([new Promise(r=>setTimeout(r,len(o))),speak(i+'-'+k)]);
  if(id!=run)return;k++;k<C[i].k.length?step():ask()};
 const ask=()=>{hush();mode='ask';playing=false;const q=C[i].q;$('pl').hidden=true;$('qu').hidden=false;$('nx').hidden=true;$('rw').hidden=false;
  $('qt').textContent=q.t;$('fb').textContent='';$('qh').textContent=q.b?'לחצו על המקום הנכון במסך למעלה.':'';
- $('st').classList.toggle('sm',!q.b);show(q.b?{...q,t:'',r:[]}:{...C[i].k[C[i].k.length-1],...(q.s?{s:q.s,x:q.x}:{}),r:[],tap:0,z:1});
+ $('st').classList.toggle('sm',!q.b);show(q.b?{...q,t:'',r:[]}:{...C[i].k[C[i].k.length-1],...(q.s?{s:q.s,x:q.x,g:q.g}:{}),r:[],tap:0,z:1});
  $('op').innerHTML=(q.o||[]).map((t,j)=>`<button data-a="${j}">${t}</button>`).join('');
  $('hs').innerHTML=(q.b||[]).map(([t,r],j)=>`<button data-a="${j}" aria-label="${t}" style="${px(r)}"></button>`).join('');
  chaps();$('qt').focus({preventScroll:true});speak(i+'-q')};
 const answer=b=>{if(mode!='ask'||!b)return;quiet();const q=C[i].q,j=+b.dataset.a,good=q.b?!!q.b[j][2]:j==q.a,f=$('fb');
  if(first[i]===null)first[i]=good;b.className=good?'ok':'no';
  if(good){mode='done';f.className='ok';f.textContent='נכון!';document.querySelectorAll('#op button').forEach(x=>x.disabled=true);max=Math.max(max,i+1);save();chaps();$('nx').textContent=i==C.length-1?'לסיום':'לקטע הבא';$('nx').hidden=false;$('nx').focus({preventScroll:true});$('nx').scrollIntoView({block:'nearest'})}
- else{f.className='no';f.textContent='לא בדיוק. '+((q.w||{})[j]||q.h);if(q.o)b.disabled=true;else setTimeout(()=>b.className='',900);save()}};
+ else{f.className='no';f.textContent='לא מדויק. '+((q.w||{})[j]||q.h);if(q.o)b.disabled=true;else setTimeout(()=>b.className='',900);save()}};
 const end=()=>{hush();mode='end';$('now').hidden=$('st').hidden=$('lo').hidden=true;$('en').hidden=false;const n=first.filter(Boolean).length;
  $('et').textContent='כל הכבוד, '+who+'!';$('es').textContent=`הציון: ${n} מתוך ${C.length} תשובות נכונות בניסיון הראשון.`;chaps();$('et').focus();send()};
 // שמירת התוצאה בגיליון של Google. בלי כתובת, הציון מוצג על המסך בלבד.
