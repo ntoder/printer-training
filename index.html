@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>איך משתמשים במדפסת</title>
+<meta name="claude:search" content="Interactive Hebrew training video for teachers on using a Konica Minolta printer. Eight short animated clips show the printer's touchscreen, its booklet tray and the Word print window; each ends with a question that must be answered correctly to continue. Teachers type their name first and see a score at the end. Light page with the school logo, a large screen, captions and Hebrew narration that can be turned off. Also: סרטון הדרכה למדפסת, צילום, חוברת, הדפסה מהמחשב.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light;--bg:#f1f4f8;--deep:#083a5c;--ink:#1f2933;--mu:#5b6775;--ln:#d5dde6;--sky:#e3eef7;--cy:#0b4f7c;--ye:#f2b63d;--dark:#1f2933;--ok:#1f7a50;--no:#b83232;--gr:linear-gradient(270deg,#0b4f7c,#f2b63d 55%,#9ccf9f)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:linear-gradient(250deg,#cfe2f1,#fdf0d0 55%,#dcefdc) fixed var(--bg);color:var(--ink);font:17px/1.5 Heebo,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--ye);outline-offset:3px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+main{--w:min(100%,calc((100dvh - 370px)*1.706));max-width:1240px;margin:auto;padding:18px 16px 28px}
+main>*{width:max(var(--w),min(100%,620px));margin-inline:auto}
+header{background:#fff;border-bottom:1px solid var(--ln);display:flex;align-items:center;gap:16px;padding:18px max(16px,4vw) 10px}
+header::before{content:"";position:absolute;inset:0 0 auto;height:8px;background:var(--gr)}
+header img{height:clamp(50px,8vh,68px);width:auto;display:block}
+h1{font-size:clamp(23px,3.2vw,34px);font-weight:800;line-height:1.1;margin:0;color:var(--cy)}
+#nm{max-width:560px;width:100%;margin-top:clamp(10px,5vh,60px);background:linear-gradient(#fff,#fff) padding-box,var(--gr) border-box;border-top:6px solid #0000;border-radius:14px;padding:clamp(20px,4vw,36px);box-shadow:0 1px 2px #1018280f,0 4px 16px #1018281a}
+#nm h2{margin:0 0 6px;font-size:clamp(28px,4vw,38px);line-height:1.1;color:var(--cy)}#nm p{margin:0 0 18px}#nm label{display:block;font-weight:700;margin-bottom:6px}
+#nm input{width:100%;font:inherit;font-size:20px;min-height:54px;padding:8px 14px;border:2px solid #9fb3da;border-radius:10px;background:#fff;color:var(--ink)}
+#nm #ne{color:var(--no);font-weight:700;min-height:1.5em;margin:6px 0 10px}#nm #ni{margin:16px 0 0;font-size:15px;color:var(--mu)}
+#ch{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;padding:0;margin-block:0 12px;list-style:none}
+#ch button{width:100%;text-align:start;padding:0 0 4px;font-size:clamp(13px,1.6vw,14px);line-height:1.25;min-height:44px;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start}
+#ch button:disabled{cursor:default;color:var(--mu)}
+#ch i{display:block;height:7px;border-radius:4px;background:#fff;box-shadow:inset 0 0 0 1px #c3cfdb;margin-bottom:6px;flex:none;overflow:hidden}
+#ch i b{display:block;height:100%;width:0;background:var(--c);transition:width .4s}
+#now{display:none;margin:0 0 10px;font-weight:700;color:var(--cy)}@media(max-width:640px){#ch span{display:none}#ch button{min-height:30px;padding-top:8px}#ch{margin-bottom:0}#now{display:block}}
+#ch [aria-current]{font-weight:700;color:var(--cy)}
+#st{position:relative;aspect-ratio:1600/938;overflow:hidden;border-radius:18px;border:7px solid #0000;background:linear-gradient(var(--dark),var(--dark)) padding-box,var(--gr) border-box;box-shadow:0 14px 34px #10182833}
+#st.sm{width:min(100%,58vh)}
+#wd{position:absolute;left:0;top:0;width:1600px;height:938px;transform-origin:0 0;direction:ltr;transition:transform .8s cubic-bezier(.4,0,.2,1)}
+#wd>img,#ms{position:absolute;inset:0;width:1600px;height:938px;opacity:0;transition:opacity .35s}
+#wd>.on{opacity:1}
+#rg i{position:absolute;border:6px solid var(--ye);border-radius:14px;animation:pop .45s}
+@keyframes pop{from{transform:scale(1.25);opacity:0}}
+#tp{position:absolute;width:90px;height:90px;margin:-45px;border-radius:50%;background:#ffd23fb0;border:6px solid #fff;opacity:0}
+#tp.go{animation:tap 1s var(--d) both}
+@keyframes tap{0%{transform:scale(2.4);opacity:0}45%{transform:scale(1);opacity:1}60%{transform:scale(.7);opacity:1}100%{transform:scale(1.7);opacity:0}}
+#ct{position:absolute;left:955px;top:106px;width:94px;height:60px;background:#1b2140;color:#fff;font:500 50px/60px Heebo,Arial;text-align:right;padding-right:8px}
+.pg{position:absolute;top:290px;width:150px;height:205px;background:#fff;box-shadow:0 6px 16px #0005;padding:26px 20px;animation:drop .6s both}
+.pg::before{content:"";display:block;height:140px;background:repeating-linear-gradient(#8794b3 0 6px,#fff 6px 20px)}
+@keyframes drop{from{transform:translateY(-120px);opacity:0}}
+#ex .st g{animation:drop .35s both}#ex .go{animation:out 1.3s .9s both}@keyframes out{to{transform:translateX(-1300px)}}
+.ten{position:absolute;left:1230px;top:90px;width:260px;height:260px;border-radius:50%;background:#fff;border:14px solid var(--ye);color:var(--cy);font:800 140px/232px Heebo,Arial;text-align:center;animation:pop .4s 1.7s both}.ten.zero{animation-delay:2.1s}
+#bk{position:absolute;left:560px;top:250px;width:480px;height:430px;animation:drop .7s 1.6s both}
+#hs button{position:absolute;border-radius:14px;outline-offset:0}
+#hs button:hover{box-shadow:0 0 0 6px #ffd23faa}
+#hs .no{box-shadow:0 0 0 8px var(--no)}#hs .ok{box-shadow:0 0 0 8px #19b56a}
+#go{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:14px;background:#ffffffe6;color:var(--ink);text-align:center;padding:16px}
+#go p{margin:0;font-size:clamp(17px,2.4vw,24px);font-weight:500}
+.pr{background:var(--cy);color:#fff;font-weight:700;font-size:20px;min-height:54px;padding:8px 34px;border-radius:10px;box-shadow:0 6px 16px -8px #0b4f7c}
+.pr:hover{background:var(--deep)}
+#dg{position:absolute;inset:0;background:#0006;opacity:0;transition:opacity .3s;font:12px/1.2 "Segoe UI",Arial,sans-serif;color:#111}#dg.on{opacity:1}
+#dg>div{position:absolute;left:373px;top:31px;width:449px;height:461px;transform:scale(1.9);transform-origin:0 0;background:#f0f0f0;border:1px solid #888;box-shadow:0 8px 26px #0007}
+#dg i{position:absolute;font-style:normal;white-space:nowrap}#dg .f{background:#fff;border:1px solid #ccc;border-bottom-color:#555;padding:3px 5px;letter-spacing:2px}#dg .g{color:#999}#dg .g.f{background:#f0f0f0;border-color:#ccc;letter-spacing:0}
+#dg .x{border:1px solid #d5d5d5}#dg .b{background:#fdfdfd;border:1px solid #ccc;border-radius:3px;display:grid;place-items:center}#dg .o{width:13px;height:13px;border-radius:50%;border:1px solid #aaa}
+/* Word */
+#ms{background:#fff;color:#222;direction:rtl;font:24px/1.2 "Segoe UI",Heebo,Arial}
+#ms>*{position:absolute}
+#ms .sb{right:0;top:0;width:280px;height:938px;background:#2b579a;color:#fff;padding:120px 0 0}
+#ms .sb span{display:block;padding:12px 44px}#ms .sb .cur{background:#4a73b0}
+#ms .pv{left:0;top:0;width:740px;height:938px;background:#e8e8e8}
+#ms .pv::after{content:"";position:absolute;left:130px;top:70px;width:480px;height:680px;background:linear-gradient(#fff,#fff) 0 0/100% 50px no-repeat,linear-gradient(90deg,#fff 0 50px,#0000 50px 430px,#fff 430px),repeating-linear-gradient(#aeb4c0 0 7px,#fff 7px 27px);box-shadow:0 3px 14px #0003}
+#ms h2,#ms h3{margin:0;color:#2b579a;right:310px;font-weight:500}#ms h2{color:#333;font-size:56px;top:24px}#ms h3{font-size:34px}
+.bx{border:2px solid #aaa;background:#fff;display:flex;align-items:center;gap:16px;padding:0 16px;line-height:1.15}
+.bx small,.li small{display:block;color:#555;font-size:19px}
+.bx svg,.li svg{width:40px;height:40px;flex:none}
+.bx::after{content:"";border:8px solid #0000;border-top-color:#444;margin-inline-start:auto;margin-top:8px}.bx.n::after{display:none}
+.li{left:790px;width:500px;height:49px;background:#fff;display:flex;align-items:center;gap:16px;padding:0 16px;font-size:21px;line-height:1.05;font-weight:600}
+.li small{font-size:16px;font-weight:400}.li.er small{color:#b3261e}
+#ls{left:0;top:0;opacity:0;transition:opacity .25s}#ls.on{opacity:1}#ls .li{position:absolute}
+#ls::before{content:"";position:absolute;left:784px;top:380px;width:512px;height:548px;background:#fff;box-shadow:0 4px 18px #0006}
+</style>
+<header><img src="logo.png" alt="נצח ישראל"><h1>איך משתמשים במדפסת</h1></header>
+<main>
+<form id="nm"><h2>ברוכים הבאים</h2><p>שמונה קטעים קצרים. אחרי כל קטע עונים נכון וממשיכים.</p>
+<label for="nf">שם פרטי ושם משפחה</label><input id="nf" name="teacher" type="text" maxlength="60" autocomplete="off" required>
+<p id="ne" role="alert"></p><button class="pr" id="gb">התחלה</button><p id="ni" hidden>בסיום, השם והציון נשלחים להנהלת בית הספר.</p></form>
+<ol id="ch" hidden></ol><p id="now" hidden></p>
+<div id="st" hidden><div id="wd">
+<img id="s-copy" src="copy.jpg" alt=""><img id="s-app" src="app.jpg" alt=""><img id="s-off" src="off.jpg" alt=""><img id="s-book" src="book.jpg" alt=""><img id="s-booka3" src="booka3.jpg" alt="">
+<img id="s-tray1" src="tray1.jpg" alt=""><img id="s-tray2" src="tray2.jpg" alt="">
+<div id="ms" aria-hidden="true"></div><div id="dg" aria-hidden="true"></div><div id="ex"></div><div id="rg"></div><div id="tp"></div><div id="hs"></div></div>
+
+</div>
+<style>
+#lo{margin-top:22px;min-height:150px}
+#cp{font-size:clamp(20px,2.6vw,27px);font-weight:500;line-height:1.35;margin:0 0 12px;min-height:2.7em;text-wrap:balance}
+.ct{display:flex;gap:10px;flex-wrap:wrap}
+.ct button,.gh{min-height:44px;padding:6px 18px;border-radius:9px;background:#fff;border:1px solid #b9c6d3;color:var(--cy);font-weight:700}
+.ct button:hover,.gh:hover{background:var(--sky)}
+#qu{background:linear-gradient(#fff,#fff) padding-box,var(--gr) border-box;border-top:6px solid #0000;color:var(--dark);border-radius:14px;padding:18px 20px;box-shadow:0 1px 2px #1018280f,0 4px 16px #1018281a}
+#qu h2,#en h2{color:var(--cy)}#qu h2{font-size:clamp(20px,2.5vw,26px);line-height:1.25;margin:0 0 4px;text-wrap:balance}
+#qu p{margin:0}
+#op{display:grid;gap:8px;margin-top:12px}
+#op button{border:2px solid #9fb3da;border-radius:10px;min-height:50px;padding:8px 16px;text-align:start;font-weight:500}
+#op button:hover:enabled{border-color:var(--cy);background:#e9f6fb}
+#op .no{border-color:var(--no);color:var(--no)}#op .ok{border-color:var(--ok);background:#e3f6ea;color:#074f2b;opacity:1}
+#fb{font-weight:700;margin-top:12px!important}#fb.no{color:var(--no)}#fb.ok{color:var(--ok)}
+#ac{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+#en{background:linear-gradient(#fff,#fff) padding-box,var(--gr) border-box;border-top:6px solid #0000;color:var(--dark);border-radius:14px;padding:clamp(20px,4vw,40px);max-width:1000px;width:100%;box-shadow:0 1px 2px #1018280f,0 4px 16px #1018281a}
+#en h2{font-size:clamp(28px,4vw,42px);line-height:1.1;margin:0 0 8px}
+#en section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:24px 32px;margin:26px 0}
+#en #es{font-size:20px;margin:0}#sv{margin:6px 0 10px;font-weight:700}#sv.ok{color:var(--ok)}#sv.no{color:var(--no)}#en h3{margin:0 0 6px;font-size:21px;border-top:6px solid var(--c);padding-top:10px}#en ol{margin:0;padding-inline-start:22px}
+</style>
+<div id="lo" hidden>
+<div id="pl"><p id="cp"></p><div class="ct"><button id="bp">השהיה</button><button id="br">מהתחלת הקטע</button><button id="bv">קול: פועל</button></div></div>
+<div id="qu" hidden><h2 id="qt" tabindex="-1"></h2><p id="qh"></p><div id="op"></div><p id="fb" aria-live="polite"></p><div id="ac"><button class="pr" id="nx" hidden>לקטע הבא</button><button class="gh" id="rw">צפייה חוזרת בקטע</button></div></div>
+</div>
+<div id="en" hidden><h2 id="et" tabindex="-1">סיימתם!</h2><p id="es"></p><p id="sv" role="status"></p><button class="gh" id="re" type="button" hidden>שליחה חוזרת</button>
+<section><div style="--c:#0b4f7c"><h3>צילום רגיל</h3><ol><li>מניחים את הדפים</li><li>בוחרים דו-צדדי או הידוק לפי הצורך</li><li>מצלמים עותק אחד ובודקים</li><li>יצא טוב? מצלמים את השאר</li></ol></div>
+<div style="--c:#f2b63d"><h3>חוברת</h3><ol><li>יישום, ואז חוברת</li><li>דולק</li><li>כריכה ימנית</li><li>הידוק במרכז וקיפול</li><li>נייר A3 ממגש 2</li><li>אישור, ואז התחל</li><li>נשארים ליד המדפסת ומוציאים כל 10 חוברות</li></ol></div>
+<div style="--c:#8cc490"><h3>מהמחשב</h3><ol><li>קובץ, ואז הדפס</li><li>בוחרים מדפסת בלי הודעת שגיאה</li><li>משאירים עותק אחד ולוחצים הדפס</li><li>מקלידים את הקוד בשדה Password ולוחצים OK</li><li>יצא טוב? מדפיסים את השאר</li></ol></div></section>
+<button class="pr" id="ag">מורה נוסף</button></div>
+</main>
+<script>
+// כתובת השמירה: מדביקים כאן את הכתובת שמסתיימת ב-/exec
+const SAVE_URL='';
+{
+const $=i=>document.getElementById(i);
+const P='<svg viewBox="0 0 40 40"><path d="M10 4h20v12H10z" fill="#fff" stroke="#444" stroke-width="2"/><path d="M3 14h34v16H3z" fill="#5b6472"/><path d="M10 23h20v13H10z" fill="#fff" stroke="#444" stroke-width="2"/></svg>';
+const D='<svg viewBox="0 0 40 40"><path d="M8 3h17l8 8v26H8z" fill="#fff" stroke="#555" stroke-width="2"/><path d="M13 16h15M13 22h15M13 28h15" stroke="#888" stroke-width="2"/></svg>';
+const LI=[['Brother MFC-L2800DW Printer'],['Fax'],['Microsoft Print to PDF'],['Microsoft XPS Document Writer'],['מדפסת חוברות A3'],['מדפסת חוברות A4'],['מדפסת צבע חדשה'],['מורים שחור לבן',1],['מכונת צבע..',1],['שחור לבן'],['שלח אל OneNote 16']];
+const SE=[['הדפס את כל העמודים','המסמך כולו'],['הדפסה בשני צדדים','הפוך עמודים בצד הארוך'],['נאסף','1,2,3   1,2,3   1,2,3'],['כיוון הדפסה לאורך'],['A4','21 ס"מ x 29.7 ס"מ'],['שוליים רגילים'],['עמוד אחד לגיליון']];
+const li=i=>[790,384+i*49,500,49],se=i=>[800,440+i*68,490,62];
+const px=([x,y,w,h])=>`left:${x}px;top:${y}px;width:${w}px;height:${h}px`;
+$('ms').innerHTML=`<div class="pv"></div><div class="sb">${['מידע','חדש','פתח','שמור','שמור בשם','הדפס','שתף','יצא','סגור'].map(t=>`<span${t=='הדפס'?' class="cur"':''}>${t}</span>`).join('')}</div><h2>הדפס</h2>
+<div style="${px([1150,110,140,140])};border:2px solid #aaa;display:grid;place-content:center;justify-items:center;gap:8px"><span style="width:58px">${P}</span>הדפס</div>
+<div style="right:470px;top:126px">עותקים:</div><div id="cn" style="${px([880,118,150,46])};border:2px solid #aaa;padding:6px 12px">1</div>
+<h3 style="top:266px">מדפסת</h3><div class="bx" style="${px([800,312,490,66])}">${P}<span><span id="pn"></span><small>מוכן</small></span></div>
+<h3 style="top:390px">הגדרות</h3>${SE.map(([a,b],i)=>`<div class="bx" style="${px(se(i))}">${D}<span>${a}${b?`<small>${b}</small>`:''}</span></div>`).join('')}
+<div id="ls">${LI.map(([a,e],i)=>`<div class="li${e?' er':''}" style="${px(li(i))}">${P}<span dir="auto">${a}<small dir="rtl">${e?'שגיאה - מוחק - לא מקוון: 1 מסמך בהמתנה':'מוכן'}</small></span></div>`).join('')}</div>`;
+
+const dl=(x,y,w,h)=>[373+x*1.9,31+y*1.9,w*1.9,h*1.9];
+const T=(x,y,t,c='')=>`<i class="${c}" style="left:${x}px;top:${y}px">${t}</i>`,B=(x,y,w,h,t='',c='b')=>`<i class="${c}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px">${t}</i>`;
+$('dg').innerHTML='<div>'+B(0,0,447,30,'','" style="background:#e6f4f1;')+T(9,8,'KONICA MINOLTA C650iSeriesPCL User Authentication/Account Track')+T(427,6,'✕')+B(16,45,194,236,'','x')+B(229,45,194,236,'','x')
++T(25,38,'<span style="background:#f0f0f0">User Authentication</span>')+T(238,38,'<span style="background:#f0f0f0">Account Track</span>')+B(30,63,13,13,'','o')+T(48,62,'Public User','g')+B(30,87,13,13,'','o')+T(48,86,'Recipient User','g')
++T(58,116,'User Name','g')+B(58,133,137,21,'user','f g')+T(58,162,'Password','g')+B(58,179,137,21,'','f g')+B(25,217,147,20,'Server Setting...','b g')+T(258,62,'Department Name')+B(258,79,137,22,'','f')+T(258,107,'Password')+'<i id="cd" class="f" style="left:258px;top:124px;width:137px;height:24px"></i>'
++B(290,290,132,22,'Verify')+T(41,325,'Enable Single Sign-On functionality for printing functions','g')+B(25,325,13,13,'','x')+B(12,413,423,1,'','x')+B(190,427,73,21,'OK')+B(272,427,73,21,'Cancel')+B(354,427,73,21,'Help')+'</div>';
+const R={st:[1262,842,314,80],cnt:[890,66,165,108],row:[5,608,1185,210],dup:[858,614,160,200],fin:[1026,614,162,180],qs:[1130,496,256,110],rs:[312,842,216,80],ap:[1238,756,160,62],bk:[708,72,160,174],on:[62,244,82,80],ri:[356,636,274,64],ce:[700,528,318,76],pa:[1046,344,320,110],ok:[1272,714,94,92],hd:[360,66,520,106],sel:[800,312,490,66],cop:[870,110,260,62],prb:[1150,110,140,140],fi:[1326,384,274,53]};
+const booklet='<svg id="bk" viewBox="0 0 480 430"><path d="M60 40 380 20v370L60 400z" fill="#c9d3e6"/><path d="M40 34 380 14v374L40 396z" fill="#fff" stroke="#0d1b3a" stroke-width="5"/><path d="M380 14c26 4 34 14 34 22v336c0 8-10 14-34 16z" fill="#0091bf" stroke="#0d1b3a" stroke-width="5"/><path d="M397 90v44M397 270v44" stroke="#ffd23f" stroke-width="9" stroke-linecap="round"/><text x="210" y="215" font-family="Heebo,Arial" font-weight="800" font-size="72" text-anchor="middle" fill="#0d1b3a">חוברת</text></svg>';
+const trayR=[630,560,325,355];
+const bks=c=>`<svg class="${c}" viewBox="0 0 1600 938" style="position:absolute;inset:0;width:1600px;height:938px">${Array.from({length:10},(_,j)=>`<g style="animation-delay:${c=='st'?j*.16:0}s"><path d="M600 ${690-j*22}l70-190h430l30 190z" fill="${j%2?'#f4f7fb':'#fff'}" stroke="#0b4f7c" stroke-width="4" stroke-linejoin="round"/><path d="M1100 ${500-j*22}l30 190" stroke="#f2b63d" stroke-width="9"/></g>`).join('')}</svg>`;
+const stack=bks('st')+'<b class="ten">10</b>',gone=bks('go')+'<b class="ten zero">0</b>';
+const pages='<div class="pg" style="left:220px"></div><div class="pg" style="left:245px;animation-delay:.3s"></div>',outp=pages+'<div class="pg" style="left:800px;animation-delay:2.2s"></div><div class="pg" style="left:825px;animation-delay:2.5s"></div>',n29='<div id="ct">29</div>';
+// t=כיתוב, v=מה שמוקרא (אם שונה), s=מסך, r=מסגרות, tap=לחיצה, z=זום
+const C=[
+{n:'צילום רגיל',k:[
+ {s:'copy',t:'מניחים את הדפים במדפסת. על המסך כתוב: מוכן להעתקה.',r:['hd'],x:pages},
+ {s:'copy',t:'קודם מצלמים עותק אחד לבדיקה: לוחצים התחל.',r:['st'],tap:1,x:outp},
+ {s:'copy',t:'יצא טוב? מקלידים בלוח הספרות כמה עותקים חסרים. טעיתם? לוחצים C.',r:['cnt'],z:1.7,x:pages+n29},
+ {s:'copy',t:'לוחצים שוב התחל, וכל השאר יוצאים.',r:['st'],tap:1,x:outp+n29}],
+ q:{t:'צריך 30 עותקים לכיתה. מה עושים?',s:'copy',x:outp+n29,o:['מקלידים 30, לוחצים התחל ובודקים בסוף','מצלמים עותק אחד, בודקים, ואז מצלמים עוד 29','מקלידים 29, לוחצים איפוס ובודקים את המסך'],a:1,h:'קודם עותק אחד. אם משהו לא יצא טוב, לא מבזבזים 30 דפים.'}},
+{n:'דו-צדדי והידוק',k:[
+ {s:'copy',t:'השורה הזאת קובעת איך ייראה הצילום.',r:['row']},
+ {s:'copy',t:'דו-צדדי: כאן בוחרים לצלם על שני צדי הדף.',r:['dup'],z:1.5},
+ {s:'copy',t:'גימור: כאן בוחרים להדק את הדפים בסיכה.',r:['fin'],z:1.5},
+ {s:'copy',t:'איפוס מחזיר את כל ההגדרות למצב הרגיל.',r:['rs'],z:1.3}],
+ q:{t:'רוצים שהדפים ייצאו מהודקים בסיכה. איפה לוחצים?',s:'copy',b:[['סוג מקור',[8,618,162,150]],['צבע',[180,618,162,150]],['צפיפות',[352,618,160,150]],['נייר',[524,618,158,150]],['זום',[692,618,156,150]],['דו-צדדי',[858,618,158,150]],['גימור',[1026,618,160,150],1],['הידוק למעלה משמאל',R.qs,1],['יישום',R.ap],['איפוס',R.rs],['התחל',R.st]],h:'חפשו את הכפתור עם ציור של שדכן.'}},
+{n:'פתיחת חוברת',k:[
+ {s:'copy',t:'רוצים חוברת מקופלת ומהודקת? מתחילים במסך ההעתקה.',r:[],x:booklet},
+ {s:'copy',t:'לוחצים על יישום, למטה בצד ימין.',r:['ap'],z:1.5,tap:1},
+ {s:'app',t:'נפתח מסך חדש. מתחת למילה פריסה לוחצים על חוברת.',r:['bk'],z:1.5,tap:1}],
+ q:{t:'איפה לוחצים כדי להתחיל להכין חוברת?',s:'copy',b:[['סוג מקור',[8,618,162,150]],['צבע',[180,618,162,150]],['צפיפות',[352,618,160,150]],['נייר',[524,618,158,150]],['זום',[692,618,156,150]],['דו-צדדי',[858,618,158,150]],['גימור',[1026,618,160,150]],['הידוק למעלה משמאל',R.qs],['יישום',R.ap,1],['איפוס',R.rs],['התחל',R.st]],h:'הכפתור קטן ונמצא למטה בצד ימין, מעל התחל.'}},
+{n:'הגדרות חוברת',k:[
+ {s:'off',t:'לוחצים על דולק, וההגדרות נפתחות.',r:['on'],z:1.5,tap:1},
+ {s:'book',t:'לחוברת בעברית בוחרים כריכה ימנית.',r:['ri'],z:1.4,tap:1},
+ {s:'book',t:'בוחרים הידוק במרכז וקיפול.',r:['ce'],z:1.4,tap:1},
+ {s:'book',t:'לוחצים על נייר ובוחרים A3 ממגש 2.',r:['pa'],z:1.4,tap:1},
+ {s:'booka3',t:'לוחצים אישור, ואז התחל.',r:['ok','st'],z:1.2,tap:1}],
+ q:{t:'איזה נייר בוחרים לחוברת?',o:['A4 ממגש 2','A3 ממגש 2','A5 ממגש 2'],a:1,s:'book',h:'את הדף מקפלים באמצע, ולכן צריך דף גדול יותר.'}},
+{n:'איסוף חוברות',k:[
+ {s:'tray1',t:'החוברות יוצאות בצד המדפסת, במגש התחתון.',r:[trayR],z:1.2},
+ {s:'tray2',t:'אחרי 10 חוברות המדפסת עוצרת.',v:'אחרי עשר חוברות המדפסת עוצרת.',r:[],x:stack},
+ {s:'tray2',t:'מוציאים את 10 החוברות, והיא ממשיכה להדפיס.',v:'מוציאים את עשר החוברות, והיא ממשיכה להדפיס.',r:[],x:gone},
+ {s:'tray1',t:'לכן נשארים ליד המדפסת עד שכל החוברות מוכנות.',r:[trayR]}],
+ q:{t:'רוצים 30 חוברות, והמדפסת עצרה אחרי 10. מה עושים?',v:'רוצים שלושים חוברות, והמדפסת עצרה אחרי עשר. מה עושים?',s:'tray2',x:stack,o:['מכבים את המדפסת ומדליקים אותה שוב','מוציאים את 10 החוברות מהמגש התחתון','לוחצים שוב על התחל ומחכים עוד קצת'],a:1,h:'המגש התחתון מלא. המדפסת מחכה שיפנו אותו.'}},
+{n:'בחירת מדפסת',k:[
+ {s:'ms',p:4,t:'במחשב: ב-Word לוחצים קובץ ואז הדפס.',v:'במחשב: בוורד לוחצים קובץ ואז הדפס.',r:['fi'],tap:1},
+ {s:'ms',p:4,t:'לוחצים על שם המדפסת כדי לפתוח את הרשימה.',r:['sel'],z:1.3,tap:1},
+ {s:'ms',p:4,l:1,t:'שחור לבן לדפים רגילים, מדפסת צבע חדשה לצבע, ומדפסת חוברות לחוברות.',r:[li(4),li(5),li(6),li(9)],z:1.3},
+ {s:'ms',p:4,l:1,t:'יש שתי מדפסות חוברות: A3 לחוברת גדולה, A4 לחוברת קטנה.',r:[li(4),li(5)],z:1.4},
+ {s:'ms',p:4,l:1,t:'כתוב שגיאה או לא מקוון? לא בוחרים במדפסת הזאת.',r:[li(7),li(8)],z:1.4}],
+ q:{t:'מדפיסים מבחן בשחור-לבן. באיזו מדפסת בוחרים?',s:'ms',p:4,l:1,f:[784,380,512,548],z:1.6,b:LI.map(([a],i)=>[a,li(i),i==9]),h:'חפשו מדפסת בשחור-לבן שכתוב מתחתיה מוכן.',w:{7:'השם מתאים, אבל כתוב שם שגיאה. חפשו מדפסת שכתוב מתחתיה מוכן.'}}},
+{n:'הדפסה',k:[
+ {s:'ms',p:9,t:'בודקים שמופיע שם המדפסת הנכון.',r:['sel'],z:1.3},
+ {s:'ms',p:9,t:'כאן קובעים אם להדפיס על צד אחד או על שני צדדים.',r:[se(1)],z:1.3},
+ {s:'ms',p:9,t:'משאירים עותק אחד לבדיקה.',r:['cop'],z:1.4},
+ {s:'ms',p:9,t:'לוחצים הדפס.',r:['prb'],z:1.3,tap:1}],
+ q:{t:'רוצים לחסוך נייר ולהדפיס על שני צדי הדף. איפה לוחצים?',s:'ms',p:9,f:[800,60,490,520],z:1.45,b:[['הדפס',R.prb],['עותקים',R.cop],['מדפסת',R.sel],...SE.map(([a],i)=>[a,se(i),i==1])],h:'חפשו תחת הגדרות את השורה עם המילה צדדים.'}},
+{n:'קוד ובדיקה',k:[
+ {s:'ms',p:9,d:1,t:'אחרי שלוחצים הדפס נפתח חלון. צריך להקליד בו את הקוד שלכם.',v:'אחרי שלוחצים הדפס, נפתח חלון. צריך להקליד בו את הקוד שלכם.',r:[]},
+ {s:'ms',p:9,d:2,t:'מקלידים את הקוד בצד ימין, בשדה Password.',v:'מקלידים את הקוד בצד ימין, בשדה פסוורד.',r:[dl(258,124,137,24)],z:1.5},
+ {s:'ms',p:9,d:2,t:'השדה Department Name נשאר ריק.',v:'השדה דיפארטמנט ניים נשאר ריק.',r:[dl(258,79,137,22)],z:1.5},
+ {s:'ms',p:9,d:2,t:'לוחצים OK, והולכים לבדוק את הדף במדפסת.',v:'לוחצים אוקיי, והולכים לבדוק את הדף במדפסת.',r:[dl(190,427,73,21)],z:1.3,tap:1},
+ {s:'ms',p:9,c:29,t:'יצא טוב? מדפיסים שוב, הפעם את כל העותקים שחסרים.',r:['cop','prb'],z:1.4}],
+ q:{t:'איפה מקלידים את הקוד?',s:'ms',p:9,d:1,f:dl(20,40,409,280),z:1.6,b:[['Department Name',dl(258,79,137,22)],['Password, צד ימין',dl(258,124,137,24),1],['User Name',dl(58,133,137,21)],['Password, צד שמאל',dl(58,179,137,21)],['Server Setting',dl(25,217,147,20)],['Verify',dl(290,290,132,22)]],h:'חפשו בצד ימין את השדה שמתחת למילה Password.',w:{0:'השדה הזה נשאר ריק. הקוד הולך בשדה שמתחתיו.',3:'השדה הזה אפור ולא פעיל. חפשו את Password בצד ימין.'}}}
+];
+let i=0,k=0,run=0,playing=false,voice=null,vOn=true,mode='start',first=C.map(()=>null),max=0,cur=null;
+let who='',tid='';
+try{const d=JSON.parse(sessionStorage.pr4||'null');if(d&&d.max<C.length){max=i=d.max;first=d.first;who=d.who||'';tid=d.tid||''}}catch(e){}
+const save=()=>{try{sessionStorage.pr4=JSON.stringify({max,first,who,tid})}catch(e){}};
+const rc=r=>typeof r=='string'?R[r]:r;
+const cam=(b,z=1)=>{const w=$('st').clientWidth,q=w/1600;let x=0,y=0;if(b&&z>1){x=Math.min(Math.max(b[0]+b[2]/2-800/z,0),1600-1600/z);y=Math.min(Math.max(b[1]+b[3]/2-469/z,0),938-938/z)}$('wd').style.transform=`scale(${q*z}) translate(${-x}px,${-y}px)`};
+const show=o=>{cur=o;for(const s of['copy','app','off','book','booka3','tray1','tray2'])$('s-'+s).classList.toggle('on',o.s==s);$('ms').classList.toggle('on',o.s=='ms');
+ $('ls').classList.toggle('on',!!o.l);$('dg').classList.toggle('on',!!o.d);$('cd').textContent=o.d==2?'●●●●':'';$('pn').textContent=LI[o.p||4][0];$('cn').textContent=o.c||1;
+ if($('ex').dataset.x!==(o.x||'')){$('ex').dataset.x=o.x||'';$('ex').innerHTML=o.x||''}
+ const r=(o.r||[]).map(rc);$('rg').innerHTML=r.map(a=>`<i style="${px([a[0]-8,a[1]-8,a[2]+16,a[3]+16])}"></i>`).join('');
+ const u=r.length?[Math.min(...r.map(a=>a[0])),Math.min(...r.map(a=>a[1]))]:null;
+ if(u){u[2]=Math.max(...r.map(a=>a[0]+a[2]))-u[0];u[3]=Math.max(...r.map(a=>a[1]+a[3]))-u[1]}
+ cam(o.f||u,o.z);const t=$('tp');t.className='';if(o.tap&&r.length){const a=r[r.length-1];t.style.cssText=`left:${a[0]+a[2]/2}px;top:${a[1]+a[3]/2}px;--d:${Math.max(1200,len(o)-1500)}ms`;void t.offsetWidth;t.className='go'}};
+const DUR={"0-0":4.92,"0-1":4.0,"0-2":6.32,"0-3":3.21,"0-q":2.95,"1-0":2.89,"1-1":3.71,"1-2":3.26,"1-3":2.97,"1-q":3.75,"2-0":4.3,"2-1":3.03,"2-2":4.36,"2-q":2.63,"3-0":3.14,"3-1":3.09,"3-2":2.62,"3-3":4.02,"3-4":2.42,"3-q":2.02,"4-0":3.28,"4-1":2.85,"4-2":3.12,"4-3":3.8,"4-q":4.22,"5-0":4.44,"5-1":3.24,"5-2":5.95,"5-q":4.54,"6-0":3.34,"6-1":3.8,"6-2":2.47,"6-3":1.88,"6-q":5.27,"7-0":5.63,"7-1":4.16,"7-2":3.37,"7-3":3.92,"7-4":4.99,"7-q":1.64,"5-4":5.53};
+const REC=true; // true: מנגן את הקריינות מתיקיית audio2
+const len=o=>REC&&vOn&&DUR[i+'-'+k]?Math.max(2900,DUR[i+'-'+k]*1000+250):Math.max(3300,o.t.length*72);
+// קריינות: קובץ לכל משפט, audio/<קטע>-<משפט>.mp3
+const au=new Audio();au.preload='auto';
+const line=key=>{const [c,n]=key.split('-');const o=n=='q'?C[c].q:C[c].k[n];return o.v||o.t};
+const speak=key=>new Promise(res=>{if(!vOn||(REC?!DUR[key]:!voice))return res();const fin=()=>{clearTimeout(t);res()};const t=setTimeout(fin,REC?DUR[key]*1000+6000:line(key).length*150+5000);
+ if(REC){au.onended=au.onerror=fin;au.src=(window.AUD&&AUD[key])||'audio2/'+key+'.mp3';au.play().catch(fin);return}
+ const u=new SpeechSynthesisUtterance(line(key));u.voice=voice;u.lang=voice.lang;u.rate=.95;u.onend=u.onerror=fin;window._u=u;speechSynthesis.cancel();speechSynthesis.speak(u)});
+const quiet=()=>{au.pause();try{speechSynthesis.cancel()}catch(e){}};
+const hush=()=>{run++;au.onended=au.onerror=null;quiet()};
+const chaps=()=>{$('now').textContent=mode=='end'?'':`קטע ${i+1} מתוך ${C.length}: ${C[i].n}`;$('ch').innerHTML=C.map((c,j)=>`<li style="--c:${['#0b4f7c','#4c6d67','#8e8c55','#d0a645','#f2b63d','#d6be5e','#b9c77f','#8cc490'][j]}"><button data-j="${j}" aria-label="${c.n}" ${j>max?'disabled':''} ${j==i&&mode!='end'?'aria-current="step"':''}><i><b style="width:${j<max?100:j==i&&mode!='end'?(mode=='ask'?92:k/c.k.length*90):0}%"></b></i><span>${c.n}</span></button></li>`).join('')};
+const step=async()=>{const id=++run,o=C[i].k[k];mode='play';$('st').classList.remove('sm');$('nm').hidden=true;$('ch').hidden=$('now').hidden=false;$('st').hidden=$('lo').hidden=$('pl').hidden=false;$('qu').hidden=$('en').hidden=true;$('hs').innerHTML='';
+ $('cp').textContent=o.t;$('bp').textContent='השהיה';playing=true;show(o);chaps();
+ await Promise.all([new Promise(r=>setTimeout(r,len(o))),speak(i+'-'+k)]);
+ if(id!=run)return;k++;k<C[i].k.length?step():ask()};
+const ask=()=>{hush();mode='ask';playing=false;const q=C[i].q;$('pl').hidden=true;$('qu').hidden=false;$('nx').hidden=true;$('rw').hidden=false;
+ $('qt').textContent=q.t;$('fb').textContent='';$('qh').textContent=q.b?'לחצו על המקום הנכון במסך למעלה.':'';
+ $('st').classList.toggle('sm',!q.b);show(q.b?{...q,t:'',r:[]}:{...C[i].k[C[i].k.length-1],...(q.s?{s:q.s,x:q.x}:{}),r:[],tap:0,z:1});
+ $('op').innerHTML=(q.o||[]).map((t,j)=>`<button data-a="${j}">${t}</button>`).join('');
+ $('hs').innerHTML=(q.b||[]).map(([t,r],j)=>`<button data-a="${j}" aria-label="${t}" style="${px(r)}"></button>`).join('');
+ chaps();$('qt').focus({preventScroll:true});speak(i+'-q')};
+const answer=b=>{if(mode!='ask'||!b)return;quiet();const q=C[i].q,j=+b.dataset.a,good=q.b?!!q.b[j][2]:j==q.a,f=$('fb');
+ if(first[i]===null)first[i]=good;b.className=good?'ok':'no';
+ if(good){mode='done';f.className='ok';f.textContent='נכון!';document.querySelectorAll('#op button').forEach(x=>x.disabled=true);max=Math.max(max,i+1);save();chaps();$('nx').textContent=i==C.length-1?'לסיום':'לקטע הבא';$('nx').hidden=false;$('nx').focus({preventScroll:true});$('nx').scrollIntoView({block:'nearest'})}
+ else{f.className='no';f.textContent='לא בדיוק. '+((q.w||{})[j]||q.h);if(q.o)b.disabled=true;else setTimeout(()=>b.className='',900);save()}};
+const end=()=>{hush();mode='end';$('now').hidden=$('st').hidden=$('lo').hidden=true;$('en').hidden=false;const n=first.filter(Boolean).length;
+ $('et').textContent='כל הכבוד, '+who+'!';$('es').textContent=`הציון: ${n} מתוך ${C.length} תשובות נכונות בניסיון הראשון.`;chaps();$('et').focus();send()};
+// שמירת התוצאה בגיליון של Google. בלי כתובת, הציון מוצג על המסך בלבד.
+let sent='';
+const send=async()=>{const v=$('sv');$('re').hidden=true;v.className='';if(!SAVE_URL){v.textContent='';return}if(sent==tid){v.className='ok';v.textContent='התוצאה נשמרה.';return}
+ v.textContent='שומרים את התוצאה...';const ab=new AbortController(),t=setTimeout(()=>ab.abort(),20000);
+ try{const q=await fetch(SAVE_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({id:tid,name:who,score:first.filter(Boolean).length,total:C.length,missed:C.filter((c,j)=>!first[j]).map(c=>c.n)}),signal:ab.signal});
+  const d=await q.json();if(!d.ok)throw 0;sent=tid;v.className='ok';v.textContent='התוצאה נשמרה.'}
+ catch(e){v.className='no';v.textContent='התוצאה לא נשמרה. בדקו את החיבור לאינטרנט ונסו שוב.';$('re').hidden=false}finally{clearTimeout(t)}};
+$('re').onclick=send;
+const play=j=>{hush();i=j;k=0;step()};
+const pause=()=>{if(mode!='play'||!playing)return;hush();playing=false;$('bp').textContent='המשך'};
+$('nm').onsubmit=e=>{e.preventDefault();const n=$('nf').value.trim().replace(/\s+/g,' ');if(n.replace(/[^\p{L}]/gu,'').length<2){$('ne').textContent='כתבו שם פרטי ושם משפחה.';$('nf').focus();return}
+ if(n!=who){who=n;tid=Date.now().toString(36)+Math.random().toString(36).slice(2,10);first=C.map(()=>null);max=0;i=0}save();play(i)};
+$('nf').value=who;$('nf').oninput=()=>$('ne').textContent='';$('ni').hidden=!SAVE_URL;
+$('bp').onclick=()=>playing?pause():step();
+$('br').onclick=$('rw').onclick=()=>play(i);
+$('nx').onclick=()=>i==C.length-1?end():play(i+1);
+$('ag').onclick=()=>{hush();first=C.map(()=>null);max=i=k=0;who=tid='';save();mode='start';$('en').hidden=$('ch').hidden=true;$('nm').hidden=false;$('gb').textContent='התחלה';$('nf').value='';$('nf').focus()};
+$('ch').onclick=e=>{const b=e.target.closest('button');if(b&&!b.disabled&&+b.dataset.j<C.length)play(+b.dataset.j)};
+$('op').onclick=$('hs').onclick=e=>answer(e.target.closest('button'));
+$('bv').onclick=()=>{vOn=!vOn;$('bv').textContent='קול: '+(vOn?'פועל':'כבוי');if(playing){hush();step()}else if(!vOn)quiet()};
+const voices=()=>{try{const a=speechSynthesis.getVoices().filter(v=>/^(he|iw)/i.test(v.lang));voice=a.find(v=>/natural|online|google|enhanced|premium/i.test(v.name))||a[0]||null}catch(e){}$('bv').hidden=!REC&&!voice};
+voices();try{speechSynthesis.addEventListener('voiceschanged',voices)}catch(e){}
+document.addEventListener('visibilitychange',()=>document.hidden&&pause());
+addEventListener('keydown',e=>{if(e.key==' '&&mode=='play'&&!e.target.closest('button')){e.preventDefault();$('bp').click()}});
+if(max){$('gb').textContent='המשך מקטע '+(i+1)}
+const ro=new ResizeObserver(()=>{if(cur){if(cur.f)return cam(cur.f,cur.z);const r=(cur.r||[]).map(rc);const a=r[0];if(!a)cam();else{const x=Math.min(...r.map(a=>a[0])),y=Math.min(...r.map(a=>a[1]));cam([x,y,Math.max(...r.map(a=>a[0]+a[2]))-x,Math.max(...r.map(a=>a[1]+a[3]))-y],cur.z)}}});
+chaps();ro.observe($('st'));
+}
+</script></body></html>
