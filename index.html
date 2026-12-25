@@ -26,7 +26,7 @@ h1{font-size:clamp(23px,3.2vw,34px);font-weight:800;line-height:1.1;margin:0;col
 #nm h2{margin:0 0 6px;font-size:clamp(28px,4vw,38px);line-height:1.1;color:var(--cy)}#nm p{margin:0 0 18px}#nm label{display:block;font-weight:700;margin-bottom:6px}
 #nm input{width:100%;font:inherit;font-size:20px;min-height:54px;padding:8px 14px;border:2px solid #9fb3da;border-radius:10px;background:#fff;color:var(--ink)}
 #nm #ne{color:var(--no);font-weight:700;min-height:1.5em;margin:6px 0 10px}#nm #ni{margin:16px 0 0;font-size:15px;color:var(--mu)}
-#ch{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:6px;padding:0;margin-block:0 12px;list-style:none}
+#ch{display:grid;grid-template-columns:repeat(17,minmax(0,1fr));gap:6px;padding:0;margin-block:0 12px;list-style:none}
 #ch button{width:100%;text-align:start;padding:0 0 4px;font-size:clamp(13px,1.6vw,14px);line-height:1.25;min-height:44px;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start}
 #ch button:disabled{cursor:default;color:var(--mu)}
 #ch i{display:block;height:7px;border-radius:4px;background:#fff;box-shadow:inset 0 0 0 1px #c3cfdb;margin-bottom:6px;flex:none;overflow:hidden}
@@ -94,7 +94,7 @@ h1{font-size:clamp(23px,3.2vw,34px);font-weight:800;line-height:1.1;margin:0;col
 </style>
 <header><img src="logo.png" alt="נצח ישראל"><h1>איך משתמשים במדפסת</h1></header>
 <main>
-<form id="nm"><h2>ברוכים הבאים</h2><p>לפניכם 16 קטעים קצרים. אחרי כל קטע תופיע שאלה, ותשובה נכונה פותחת את הקטע הבא.</p>
+<form id="nm"><h2>ברוכים הבאים</h2><p>לפניכם 17 קטעים קצרים. אחרי כל קטע תופיע שאלה, ותשובה נכונה פותחת את הקטע הבא.</p>
 <label for="nf">שם פרטי ושם משפחה</label><input id="nf" name="teacher" type="text" maxlength="60" autocomplete="off" required>
 <p id="ne" role="alert"></p><button class="pr" id="gb">התחלה</button><p id="ni" hidden>בסיום ההדרכה, השם והציון נשלחים להנהלת בית הספר.</p></form>
 <ol id="ch" hidden></ol><p id="now" hidden></p>
@@ -129,7 +129,7 @@ h1{font-size:clamp(23px,3.2vw,34px);font-weight:800;line-height:1.1;margin:0;col
 <div id="qu" hidden><h2 id="qt" tabindex="-1"></h2><p id="qh"></p><div id="op"></div><p id="fb" aria-live="polite"></p><div id="ac"><button class="pr" id="nx" hidden>לקטע הבא</button><button class="gh" id="rw">צפייה חוזרת בקטע</button></div></div>
 </div>
 <div id="en" hidden><h2 id="et" tabindex="-1">סיימתם!</h2><p id="es"></p><p id="sv" role="status"></p><button class="gh" id="re" type="button" hidden>שליחה חוזרת</button>
-<section><div style="--c:#0b4f7c"><h3>מהמחשב</h3><ol><li>לוחצים על קובץ, ואז על הדפס</li><li>בוחרים מדפסת בלי הודעת שגיאה</li><li>משאירים עותק אחד ולוחצים על הדפס</li><li>מקלידים את הקוד בשדה Password ולוחצים על OK</li><li>יצא טוב? מדפיסים את השאר</li></ol></div>
+<section><div style="--c:#0b4f7c"><h3>מהמחשב</h3><ol><li>ב-Word לוחצים על קובץ, ואז על הדפס. ב-Chrome לוחצים על Ctrl ו-P יחד</li><li>בוחרים מדפסת בלי הודעת שגיאה</li><li>משאירים עותק אחד ולוחצים על הדפס</li><li>מקלידים את הקוד בשדה Password ולוחצים על OK</li><li>יצא טוב? מדפיסים את השאר</li></ol></div>
 <div style="--c:#f2b63d"><h3>צילום רגיל</h3><ol><li>מקלידים סיסמה, לוחצים על התחבר ואז על העתק</li><li>מניחים את הדפים</li><li>יש נקודות צהובות? לוחצים על איפוס</li><li>בוחרים נייר, זום, דו-צדדי וגימור לפי הצורך</li><li>מצלמים עותק אחד ובודקים</li><li>יצא טוב? מצלמים את השאר</li></ol></div>
 <div style="--c:#8cc490"><h3>חוברת</h3><ol><li>לוחצים על יישום, ואז על חוברת</li><li>לוחצים על דולק</li><li>בוחרים כריכה ימנית</li><li>בוחרים הידוק במרכז וקיפול</li><li>בוחרים נייר A3 ממגש 2</li><li>לוחצים על אישור, ואז על התחל</li><li>נשארים ליד המדפסת ומפנים את המגש אחרי כל 10 חוברות</li></ol></div>
 <div style="--c:#b9c77f"><h3>נייר ותקלות</h3><ol><li>ממלאים את כל המגירה</li><li>מורידים ארגז שלם, לא חבילות</li><li>לא יצאה הדפסה? מוודאים שבוטלה ומאפסים</li><li>תקלה שלא נפתרה? מעדכנים את הרב שמריהו, מבטלים הדפסות ומשאירים שלט</li></ol></div></section>
@@ -214,7 +214,23 @@ const TI=[['העתק',0,0,'#4a5fc4'],['סריקה',1,0,'#2f8fc8'],['תיבת מ�
 const tico={0:'<path d="M12 10h22v30H12z" fill="none" stroke="#fff" stroke-width="5"/><path d="M26 22h22v30H26z" fill="#fff"/>',1:'<path d="M20 10h28v36H20zM10 28h16M10 38h16" fill="none" stroke="#fff" stroke-width="5"/>',2:'<path d="M10 26l20-14 20 14v24H10z" fill="none" stroke="#fff" stroke-width="5"/>'};
 const card=(x,n,t,b)=>`<rect x="${x}" y="70" width="720" height="800" rx="34" fill="#fff" stroke="#14203f" stroke-width="6"/>${b}<circle cx="${x+632}" cy="158" r="56" fill="#0b4f7c"/><text x="${x+632}" y="182" text-anchor="middle" font-size="68" fill="#fff">${n}</text><text x="${x+360}" y="815" text-anchor="middle" font-size="68" fill="#0b4f7c">${t}</text>`;
 const C1=[840,70,720,800],C2=[40,70,720,800];
+// חלון ההדפסה של Chrome
+const CH={de:[90,128,330,60],mo:[90,206,330,46],co:[270,362,150,60],hs:[60,630,600,70],pr:[232,846,170,64],ca:[90,846,130,64],pg:[90,284,330,60],la:[90,440,330,60],cl:[90,518,330,60],ds:[60,590,600,70]};
+const ct=(x,y,t,z=30,f='#1f2328',a='start')=>`<text x="${x}" y="${y}" font-size="${z}" fill="${f}" style="font-weight:500" text-anchor="${a}">${t}</text>`;
+const cs=([x,y,w,h],l,t,ic='')=>ct(640,y+40,l)+`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="#fff" stroke="#9aa0a6" stroke-width="2.5"/>`+ct(x+w-(ic?62:20),y+40,t,28)+(ic?`<g transform="translate(${x+w-50} ${y+13}) scale(.9)"><path d="M10 0h20v10H10z" fill="#5f6368"/><path d="M2 12h36v16H2z" fill="#5f6368"/><path d="M10 22h20v14H10z" fill="#fff" stroke="#5f6368" stroke-width="3"/></g>`:'')+(w>200?`<path d="M${x+18} ${y+25}h18l-9 11z" fill="#5f6368"/>`:'');
+const cpg=(x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k})"><path d="M0 0h560v790H0z" fill="#fff" stroke="#b9bdc4" stroke-width="3"/><text x="510" y="110" font-size="56" fill="#1f2328">דף עבודה</text><path d="M50 200h460M50 270h460M50 340h460M50 410h300" stroke="#aeb4c0" stroke-width="10"/></g>`;
+const ctab='<path d="M0 0h1600v938H0z" fill="#fff"/><path d="M0 0h1600v52H0z" fill="#d3e3fd"/><path d="M1180 10h330q14 0 14 14v28h-358V24q0-14 14-14z" fill="#fff"/><text x="1480" y="42" font-size="24" fill="#1f2328" style="font-weight:500">דף עבודה</text><path d="M0 52h1600v62H0z" fill="#fff"/><rect x="110" y="60" width="1330" height="44" rx="22" fill="#edf2fa"/><path d="M0 114h1600" stroke="#d5d9e0" stroke-width="2"/>';
+const key=(x,t,w)=>`<g transform="translate(${x} 330)"><rect y="10" width="${w}" height="190" rx="24" fill="#8b93a7"/><rect width="${w}" height="184" rx="24" fill="#fff" stroke="#14203f" stroke-width="6"/><text x="${w/2}" y="118" text-anchor="middle" font-size="76" fill="#14203f">${t}</text></g>`;
+const cwin=b=>`<svg viewBox="0 0 1600 938"><path d="M0 0h1600v938H0z" fill="#dadce0"/>${cpg(830,60,1.03)}<path d="M0 0h690v938H0z" fill="#fff"/><path d="M690 0v938" stroke="#c4c7cc" stroke-width="2"/>${ct(640,80,'הדפסה',38)}${ct(90,80,'עמוד אחד',28,'#1f2328','end')}${b}<path d="M0 822h690v116H0z" fill="#fff"/><path d="M0 822h690" stroke="#dadce0" stroke-width="2"/><rect x="90" y="846" width="130" height="64" rx="32" fill="#fff" stroke="#a8c7fa" stroke-width="3"/>${ct(155,888,'ביטול',28,'#0b57d0','middle')}<rect x="232" y="846" width="170" height="64" rx="32" fill="#0b57d0"/>${ct(317,888,'הדפסה',30,'#fff','middle')}</svg>`;
+const cpdf=()=>cwin(cs(CH.de,'יעד','שמירה כקובץ PDF',1)+ct(255,240,'אפשרויות נוספות',28,'#0b57d0','middle')+cs(CH.pg,'דפים','הכול')+cs([90,362,330,60],'פריסה','לאורך')+'<path d="M0 450h690" stroke="#dadce0" stroke-width="2"/>'+ct(640,522,'הגדרות נוספות')+'<path d="M96 506l14 14 14-14" fill="none" stroke="#1f2328" stroke-width="4"/>').replace("font-size=\"30\" fill=\"#fff\" style=\"font-weight:500\" text-anchor=\"middle\">הדפסה","font-size=\"30\" fill=\"#fff\" style=\"font-weight:500\" text-anchor=\"middle\">שמירה");
+const cmain=n=>cs(CH.de,'יעד',n,1)+ct(255,240,'אפשרויות נוספות',28,'#0b57d0','middle')+cs(CH.pg,'דפים','הכול')+cs(CH.co,'עותקים','1')+cs(CH.la,'פריסה','לאורך')+cs(CH.cl,'צבע','שחור-לבן')+'<path d="M0 604h690" stroke="#dadce0" stroke-width="2"/>'+ct(640,676,'הגדרות נוספות')+'<path d="M96 660l14 14 14-14" fill="none" stroke="#1f2328" stroke-width="4"/>';
+const CL=j=>[500,250+j*74,640,66];
 const SC={
+ckey:()=>`<svg viewBox="0 0 1600 938">${ctab}${cpg(500,170,1.05)}<path d="M0 114h1600v824H0z" fill="#14203f" opacity=".35"/><g class="in" direction="ltr">${key(490,'Ctrl',290)}<text x="826" y="452" text-anchor="middle" font-size="90" fill="#fff">+</text>${key(872,'P',200)}</g></svg>`,
+cwrong:()=>cpdf(),
+cok:()=>cwin(cmain('שחור לבן')),
+clist:()=>cpdf().replace('</svg>',`<path d="M0 0h1600v938H0z" fill="#000" opacity=".45"/><rect x="470" y="60" width="700" height="800" rx="22" fill="#fff"/>${ct(1130,124,'בחירת יעד',38)}<path d="M500 156h640v66H500z" fill="#eceef1"/><path d="M500 222h640" stroke="#0b57d0" stroke-width="4"/>${ct(1110,200,'יעדי חיפוש',28,'#5f6368')}${['שמירה כקובץ PDF','מדפסת חוברות A3','מדפסת חוברות A4','מדפסת צבע חדשה','שחור לבן'].map((t,j)=>ct(1070,294+j*74,t,32)+`<g transform="translate(1094 ${266+j*74})"><path d="M8 0h20v10H8z" fill="#5f6368"/><path d="M0 12h36v16H0z" fill="#5f6368"/><path d="M8 22h20v14H8z" fill="#fff" stroke="#5f6368" stroke-width="3"/></g>`).join('')}</svg>`),
+cmore:()=>cwin(ct(640,160,'הגדרות נוספות')+'<path d="M96 156l14-14 14 14" fill="none" stroke="#1f2328" stroke-width="4"/>'+cs([90,200,330,60],'גודל נייר','A4')+cs([90,290,330,60],'דפים בכל גיליון','1')+cs([90,380,330,60],'שוליים','ברירת מחדל')+cs([90,470,330,60],'שינוי קנה מידה','ברירת מחדל')+ct(640,638,'דו-צדדי')+ct(440,638,'הדפסה על שני הצדדים',28)+'<g class="in"><rect x="454" y="610" width="34" height="34" rx="6" fill="#0b57d0"/><path d="M461 627l8 9 14-17" fill="none" stroke="#fff" stroke-width="5"/></g>'),
 two:()=>svg(card(840,1,'הדפסה מהמחשב','<g transform="translate(872 330)"><rect width="270" height="190" rx="12" fill="#14203f"/><path d="M14 14h242v150H14z" fill="#4fa8e8"/><path d="M85 34h100v112H85z" fill="#fff"/><path d="M100 56h70M100 76h70M100 96h70M100 116h44" stroke="#8794b3" stroke-width="7"/><path d="M120 190h30v44h-30zM70 234h130v18H70z" fill="#14203f"/></g><path d="M1160 430h60" stroke="#f2b63d" stroke-width="18" stroke-linecap="round"/><path d="M1216 398l48 32-48 32z" fill="#f2b63d"/><g transform="translate(1290 290) scale(.5)">'+MC(0,0).replace(/<path d="M-150.*?\/>/,'')+'</g>')
  +card(40,2,'צילום במדפסת','<g transform="translate(300 300) scale(.62)">'+MC(0,0)+'</g><g class="in"><path d="M330 206l70-46h170l-70 46z" fill="#fff" stroke="#14203f" stroke-width="5"/></g><path d="M330 206h170v86H330z" fill="#f7fafc" stroke="#14203f" stroke-width="5"/><path d="M352 230h126M352 250h126M352 270h80" stroke="#8794b3" stroke-width="7"/>')),
 login:()=>login(''),login2:()=>login('<g fill="#262a38">'+[0,1,2,3].map(j=>`<circle cx="${380+j*34}" cy="321" r="10"/>`).join('')+'</g>'),
@@ -254,6 +270,16 @@ const C=[
  {s:'ms',p:9,t:'משאירים עותק אחד לבדיקה.',r:['cop'],z:1.4},
  {s:'ms',p:9,t:'לוחצים על הדפס.',r:['prb'],z:1.3,tap:1}],
  q:{t:'רוצים לחסוך נייר ולהדפיס על שני צדי הדף. על מה לוחצים?',s:'ms',p:9,f:[800,60,490,520],z:1.45,b:[['הדפס',R.prb],['עותקים',R.cop],['מדפסת',R.sel],...SE.map(([a],i)=>[a,se(i),i==1])],h:'מתחת לכותרת הגדרות, חפשו את השורה עם המילה צדדים.'}},
+{id:'c',n:'הדפסה מ-Chrome',k:[
+ {s:'sc',g:'ckey',t:'כדי להדפיס מ-Chrome, לוחצים על המקשים Ctrl ו-P יחד.',v:'כדי להדפיס מכרום, לוחצים על המקשים קונטרול ופי יחד.',r:[]},
+ {s:'sc',g:'cwrong',t:'בשורה יעד בודקים איזו מדפסת נבחרה.',r:[CH.de]},
+ {s:'sc',g:'cwrong',t:'אם זו לא המדפסת הנכונה, לוחצים על אפשרויות נוספות.',r:[CH.mo],tap:1},
+ {s:'sc',g:'clist',t:'בוחרים מהרשימה את המדפסת שצריך, למשל שחור לבן.',r:[CL(4)],tap:1},
+ {s:'sc',g:'cok',t:'משאירים עותק אחד לבדיקה.',r:[CH.co]},
+ {s:'sc',g:'cok',t:'כדי להדפיס על שני הצדדים, לוחצים על הגדרות נוספות.',r:[CH.hs],tap:1},
+ {s:'sc',g:'cmore',t:'גוללים למטה ומסמנים הדפסה על שני הצדדים.',r:[CH.ds]},
+ {s:'sc',g:'cmore',t:'בסוף לוחצים על הדפסה.',r:[CH.pr],tap:1}],
+ q:{t:'רוצים להדפיס מ-Chrome על שני הצדדים. על מה לוחצים קודם?',v:'רוצים להדפיס מכרום על שני הצדדים. על מה לוחצים קודם?',s:'sc',g:'cok',b:[['יעד',CH.de],['אפשרויות נוספות',CH.mo],['דפים',CH.pg],['עותקים',CH.co],['פריסה',CH.la],['צבע',CH.cl],['הגדרות נוספות',CH.hs,1],['הדפסה',CH.pr],['ביטול',CH.ca]],h:'האפשרות מסתתרת בתוך הגדרות נוספות.',w:{1:'כאן בוחרים מדפסת אחרת. חפשו למטה את הגדרות נוספות.'}}},
 {id:'11',n:'קוד ובדיקה',k:[
  {s:'ms',p:9,d:1,t:'אחרי שלוחצים על הדפס נפתח חלון, ובו מקלידים את הקוד שלכם.',r:[]},
  {s:'ms',p:9,d:2,t:'מקלידים את הקוד בצד ימין, בשדה Password.',v:'מקלידים את הקוד בצד ימין, בשדה פסוורד.',r:[dl(258,124,137,24)],z:1.5},
@@ -340,8 +366,8 @@ const C=[
 ];
 let i=0,k=0,run=0,playing=false,voice=null,vOn=true,mode='start',first=C.map(()=>null),max=0,cur=null;
 let who='',tid='';
-try{const d=JSON.parse(sessionStorage.pr7||'null');if(d&&d.max<C.length){max=i=d.max;first=d.first;who=d.who||'';tid=d.tid||''}}catch(e){}
-const save=()=>{try{sessionStorage.pr7=JSON.stringify({max,first,who,tid})}catch(e){}};
+try{const d=JSON.parse(sessionStorage.pr8||'null');if(d&&d.max<C.length){max=i=d.max;first=d.first;who=d.who||'';tid=d.tid||''}}catch(e){}
+const save=()=>{try{sessionStorage.pr8=JSON.stringify({max,first,who,tid})}catch(e){}};
 const rc=r=>typeof r=='string'?R[r]:r;
 const cam=(b,z=1)=>{const w=$('st').clientWidth,q=w/1600;let x=0,y=0;if(b&&z>1){x=Math.min(Math.max(b[0]+b[2]/2-800/z,0),1600-1600/z);y=Math.min(Math.max(b[1]+b[3]/2-469/z,0),938-938/z)}$('wd').style.transform=`scale(${q*z}) translate(${-x}px,${-y}px)`};
 const show=o=>{cur=o;for(const s of['copy','app','off','book','booka3','tray1','tray2'])$('s-'+s).classList.toggle('on',o.s==s);$('ms').classList.toggle('on',o.s=='ms');
@@ -352,7 +378,7 @@ const show=o=>{cur=o;for(const s of['copy','app','off','book','booka3','tray1','
  const u=r.length?[Math.min(...r.map(a=>a[0])),Math.min(...r.map(a=>a[1]))]:null;
  if(u){u[2]=Math.max(...r.map(a=>a[0]+a[2]))-u[0];u[3]=Math.max(...r.map(a=>a[1]+a[3]))-u[1]}
  cam(o.f||u,o.z);const t=$('tp');t.className='';if(o.tap&&r.length){const a=r[r.length-1];t.style.cssText=`left:${a[0]+a[2]/2}px;top:${a[1]+a[3]/2}px;--d:${Math.max(1200,len(o)-1500)}ms`;void t.offsetWidth;t.className='go'}};
-const DUR={"0-0":4.73,"0-1":4.26,"0-2":7.96,"0-3":3.79,"0-q":3.56,"1-0":4.67,"1-1":4.23,"1-2":5.13,"1-3":5.61,"1-q":2.86,"2-0":6.88,"2-1":7.39,"2-2":5.75,"2-3":4.61,"2-4":7.74,"2-q":3.53,"3-0":9.47,"3-1":7.83,"3-2":3.03,"3-3":5.0,"3-4":9.6,"3-q":4.38,"4-0":5.14,"4-1":7.9,"4-2":6.55,"4-3":6.05,"4-q":5.38,"5-0":7.84,"5-1":4.05,"5-2":5.58,"5-3":6.02,"5-4":1.89,"5-q":3.85,"12-0":3.56,"12-1":5.03,"12-2":2.48,"12-3":4.65,"12-q":2.42,"13-0":4.7,"13-1":2.18,"13-2":3.59,"13-3":4.59,"13-4":4.71,"13-q":4.69,"6-0":4.31,"6-1":2.82,"6-2":4.88,"6-q":2.59,"7-0":3.53,"7-1":2.83,"7-2":2.72,"7-3":3.74,"7-4":2.75,"7-q":1.87,"8-0":3.31,"8-1":2.88,"8-2":3.16,"8-3":3.51,"8-q":4.98,"9-0":4.43,"9-1":2.99,"9-2":8.63,"9-3":5.5,"9-4":5.24,"9-q":3.96,"10-0":2.6,"10-1":3.71,"10-2":1.92,"10-3":1.58,"10-q":4.43,"11-0":5.17,"11-1":3.41,"11-2":3.43,"11-3":3.46,"11-4":4.07,"11-q":1.29,"a-0":5.59,"a-1":1.88,"a-2":2.55,"a-q":2.52,"b-0":3.12,"b-1":5.13,"b-2":2.04,"b-3":2.7,"b-q":4.27};
+const DUR={"0-0":4.73,"0-1":4.26,"0-2":7.96,"0-3":3.79,"0-q":3.56,"1-0":4.67,"1-1":4.23,"1-2":5.13,"1-3":5.61,"1-q":2.86,"2-0":6.88,"2-1":7.39,"2-2":5.75,"2-3":4.61,"2-4":7.74,"2-q":3.53,"3-0":9.47,"3-1":7.83,"3-2":3.03,"3-3":5.0,"3-4":9.6,"3-q":4.38,"4-0":5.14,"4-1":7.9,"4-2":6.55,"4-3":6.05,"4-q":5.38,"5-0":7.84,"5-1":4.05,"5-2":5.58,"5-3":6.02,"5-4":1.89,"5-q":3.85,"12-0":3.56,"12-1":5.03,"12-2":2.48,"12-3":4.65,"12-q":2.42,"13-0":4.7,"13-1":2.18,"13-2":3.59,"13-3":4.59,"13-4":4.71,"13-q":4.69,"6-0":4.31,"6-1":2.82,"6-2":4.88,"6-q":2.59,"7-0":3.53,"7-1":2.83,"7-2":2.72,"7-3":3.74,"7-4":2.75,"7-q":1.87,"8-0":3.31,"8-1":2.88,"8-2":3.16,"8-3":3.51,"8-q":4.98,"9-0":4.43,"9-1":2.99,"9-2":8.63,"9-3":5.5,"9-4":5.24,"9-q":3.96,"10-0":2.6,"10-1":3.71,"10-2":1.92,"10-3":1.58,"10-q":4.43,"11-0":5.17,"11-1":3.41,"11-2":3.43,"11-3":3.46,"11-4":4.07,"11-q":1.29,"a-0":5.59,"a-1":1.88,"a-2":2.55,"a-q":2.52,"b-0":3.12,"b-1":5.13,"b-2":2.04,"b-3":2.7,"b-q":4.27,"c-4":1.92,"c-0":4.67,"c-1":3.52,"c-2":3.95,"c-3":4.24,"c-5":3.86,"c-6":3.89,"c-7":1.75,"c-q":3.78};
 const REC=true; // true: מנגן את הקריינות מתיקיית voice
 const len=o=>REC&&vOn&&DUR[C[i].id+'-'+k]?Math.max(2900,DUR[C[i].id+'-'+k]*1000+250):Math.max(3300,o.t.length*72);
 // קריינות: קובץ לכל משפט, audio/<קטע>-<משפט>.mp3
