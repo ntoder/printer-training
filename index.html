@@ -494,12 +494,12 @@ chaps();ro.observe($('st'));
 </script>
 <script>
 // הדמות בעמוד הפתיחה. GD: אורך ההקלטה של כל משפט בשניות
-{const GD={"g-0":4.2,"g-1":5.7,"g-2":5.82,"g-3":4.49,"g-4":7.04},GL=["שלום! רגע לפני שמתחילים, יש לי משהו לספר לכם.", "מתחילת השנה יצאו מהמדפסות שלנו יותר מ-411,000 הדפסות!", "זה בערך 13,700 הדפסות לכל כיתה, כ-150 בכל יום.", "כל דף שנחסוך ישאיר יותר תקציב לדברים שהתלמידים באמת צריכים.", "אז לפני שמדפיסים, חושבים רגע: כמה עותקים צריך, ואפשר משני הצדדים? תודה רבה!"],$=x=>document.getElementById(x),g=$('gy'),au=new Audio();let n=0,tm,snd=false;
+{const GD={"g-0":4.2,"g-1":5.7,"g-2":5.82,"g-3":3.4,"g-4":7.04},GL=["שלום! רגע לפני שמתחילים, יש לי משהו לספר לכם.", "מתחילת השנה יצאו מהמדפסות שלנו יותר מ-411,000 הדפסות!", "זה בערך 13,700 הדפסות לכל כיתה, כ-150 בכל יום.", "כל דף שנחסוך ישאיר יותר תקציב לדברים אחרים.", "אז לפני שמדפיסים, חושבים רגע: כמה עותקים צריך, ואפשר משני הצדדים? תודה רבה!"],$=x=>document.getElementById(x),g=$('gy'),au=new Audio();let n=0,tm,snd=false;
 const voiced=()=>GL.every((_,j)=>GD['g-'+j]);
 const stop=()=>{clearTimeout(tm);au.pause();g.classList.remove('tk')};
 const say=()=>{clearTimeout(tm);if(n>=GL.length){g.classList.remove('tk');$('gr').textContent=voiced()?'להשמיע שוב':'עוד פעם';return}
  $('gt').textContent=GL[n];g.classList.add('tk');const k='g-'+n,d=GD[k]?GD[k]*1000:1200+GL[n].length*62;
- if(snd&&GD[k]){au.src=(window.AUD&&AUD[k])||'voice/'+k+'.mp3';au.play().catch(()=>{})}
+ if(snd&&GD[k]){au.src=(window.AUD&&AUD[k])||'voice/'+k+'.mp3?v=2';au.play().catch(()=>{})}
  tm=setTimeout(()=>{g.classList.remove('tk');n++;tm=setTimeout(say,450)},d)};
 const go=v=>{stop();n=0;snd=v;$('gr').textContent=v?'מההתחלה':voiced()?'להשמעה עם קול':'עוד פעם';say()};
 $('gr').onclick=()=>go(voiced());
