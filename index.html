@@ -26,13 +26,15 @@ h1{font-size:clamp(23px,3.2vw,34px);font-weight:800;line-height:1.1;margin:0;col
 #nm h2{margin:0 0 6px;font-size:clamp(28px,4vw,38px);line-height:1.1;color:var(--cy)}#nm p{margin:0 0 18px}#nm label{display:block;font-weight:700;margin-bottom:6px}
 #nm input{width:100%;font:inherit;font-size:20px;min-height:54px;padding:8px 14px;border:2px solid #9fb3da;border-radius:10px;background:#fff;color:var(--ink)}
 #nm #ne{color:var(--no);font-weight:700;min-height:1.5em;margin:6px 0 10px}#nm #ni{margin:16px 0 0;font-size:15px;color:var(--mu)}
-#ch{display:grid;grid-template-columns:repeat(18,minmax(0,1fr));gap:6px;padding:0;margin-block:0 12px;list-style:none}
+#ch{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:6px;padding:0;margin-block:0 12px;list-style:none}
 #ch button{width:100%;text-align:start;padding:0 0 4px;font-size:clamp(13px,1.6vw,14px);line-height:1.25;min-height:44px;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start}
 #ch button:disabled{cursor:default;color:var(--mu)}
 #ch i{display:block;height:7px;border-radius:4px;background:#fff;box-shadow:inset 0 0 0 1px #c3cfdb;margin-bottom:6px;flex:none;overflow:hidden}
 #ch i b{display:block;height:100%;width:0;background:var(--c);transition:width .4s}
-#now{display:none;margin:0 0 10px;font-weight:700;color:var(--cy)}@media(max-width:860px){#ch span{display:none}#ch button{min-height:30px;padding-top:8px}#ch{margin-bottom:0}#now{display:block}}
+#now{display:none;margin:0 0 10px;font-weight:700;color:var(--cy)}@media(max-width:1250px),(max-height:720px){#ch span{display:none}#ch button{min-height:30px;padding-top:8px}#ch{margin-bottom:0}#now{display:block}}
 #ch [aria-current]{font-weight:700;color:var(--cy)}
+main>#ch{width:100%}#ch button{font-size:12.5px}
+@media(min-width:861px) and (max-height:720px){main{--w:min(100%,calc((100dvh - 330px)*1.706));padding-top:8px}header{padding-top:14px;padding-bottom:6px}#cp{font-size:20px!important;min-height:2.7em!important;margin-bottom:8px!important}#now{margin-bottom:6px}}
 #st{position:relative;aspect-ratio:1600/938;overflow:hidden;border-radius:18px;border:7px solid #0000;background:linear-gradient(var(--dark),var(--dark)) padding-box,var(--gr) border-box;box-shadow:0 14px 34px #10182833}
 #st.sm{width:min(100%,58vh)}
 #wd{position:absolute;left:0;top:0;width:1600px;height:938px;transform-origin:0 0;direction:ltr;transition:transform .8s cubic-bezier(.4,0,.2,1)}
@@ -94,7 +96,10 @@ h1{font-size:clamp(23px,3.2vw,34px);font-weight:800;line-height:1.1;margin:0;col
 </style>
 <header><img src="logo.png" alt="נצח ישראל"><h1>איך משתמשים במדפסת</h1></header>
 <main>
-<form id="nm"><h2>ברוכים הבאים</h2><p>לפניכם 18 קטעים קצרים. אחרי כל קטע תופיע שאלה, ותשובה נכונה פותחת את הקטע הבא.</p>
+<form id="nm"><div id="gy"><style>@media(min-width:900px){#nm{max-width:1120px!important;width:auto;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(7,auto) 1fr;column-gap:44px;margin-top:28px!important;margin-bottom:28px!important}#nm[hidden]{display:none}#nm>*{grid-column:1}#nm>#gb{justify-self:start}#nm>#fy{grid-column:2;grid-row:1/-1;margin:0;align-self:start}}@media(min-width:900px) and (max-height:720px){#nm{margin-top:10px!important;padding:22px 30px!important}#gy{margin-bottom:10px!important}#nm h2{font-size:28px}#nm p{margin-bottom:8px!important}#nm #ne{min-height:0;margin:4px 0}}#gy{display:flex;gap:16px;align-items:center;margin:0 0 22px}#gy svg{width:132px;height:132px;flex:none}#gb2{flex:1;min-width:0;position:relative;background:#eaf3fb;border-radius:16px;padding:14px 18px;min-height:112px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;gap:8px}#gb2::before{content:"";position:absolute;right:-13px;top:44px;border:8px solid transparent;border-left-color:#eaf3fb;border-right-width:0;border-left-width:14px}#gt{margin:0;font-size:19px;font-weight:600;line-height:1.35;max-width:none}#gr{align-self:flex-start;background:none;border:0;padding:6px 0;min-height:36px;color:#0b4f7c;font:700 16px Heebo,Arial;text-decoration:underline;cursor:pointer}#gy .mo{transform-box:fill-box;transform-origin:50% 0;transform:scaleY(.22)}#gy.tk .mo{animation:gm .34s infinite alternate ease-in-out}#gy.tk .hd{animation:gh 1.5s infinite ease-in-out}#gy .hd{transform-origin:70px 80px}#gy .ey{transform-box:fill-box;transform-origin:center;animation:ge 4s infinite}#gy .pa{transform-origin:112px 118px}#gy.tk .pa{animation:gp .9s infinite alternate ease-in-out}@keyframes gm{to{transform:scaleY(1)}}@keyframes gh{50%{transform:rotate(-4deg) translateY(-3px)}}@keyframes ge{0%,94%,100%{transform:none}97%{transform:scaleY(.08)}}@keyframes gp{to{transform:rotate(10deg)}}@media(prefers-reduced-motion:reduce){#gy *{animation:none!important}}@media(max-width:480px){#gy{gap:12px}#gy svg{width:88px;height:88px}#gb2{padding:12px 14px;min-height:150px}#gb2::before{top:36px}#gt{font-size:17px}}</style>
+<svg viewBox="0 0 140 140" aria-hidden="true"><g class="hd"><circle cx="70" cy="76" r="54" fill="#ffd34d" stroke="#14203f" stroke-width="4"/><path d="M32 40Q70 2 108 40Q70 28 32 40z" fill="#0b4f7c" stroke="#14203f" stroke-width="4" stroke-linejoin="round"/><circle cx="40" cy="90" r="8" fill="#f79a5b" opacity=".6"/><circle cx="100" cy="90" r="8" fill="#f79a5b" opacity=".6"/><g class="ey"><ellipse cx="52" cy="70" rx="6" ry="8.5" fill="#14203f"/><ellipse cx="88" cy="70" rx="6" ry="8.5" fill="#14203f"/></g><path d="M42 54q9-7 18-2M80 52q9-5 18 2" fill="none" stroke="#14203f" stroke-width="4" stroke-linecap="round"/><path class="mo" d="M50 92h40q-2 24-20 24t-20-24z" fill="#8c2f2f" stroke="#14203f" stroke-width="4" stroke-linejoin="round"/></g><g class="pa"><path d="M98 98h30v38H98z" fill="#fff" stroke="#14203f" stroke-width="4" stroke-linejoin="round"/><path d="M104 108h18M104 116h18M104 124h11" stroke="#8794b3" stroke-width="3"/><circle cx="98" cy="122" r="8" fill="#ffd34d" stroke="#14203f" stroke-width="4"/></g></svg>
+<div id="gb2"><p id="gt"></p><button id="gr" type="button">עוד פעם</button></div></div>
+<h2>ברוכים הבאים</h2><p>לפניכם 20 קטעים קצרים. אחרי כל קטע תופיע שאלה, ותשובה נכונה פותחת את הקטע הבא.</p>
 <label for="nf">שם פרטי ושם משפחה</label><input id="nf" name="teacher" type="text" maxlength="60" autocomplete="off" required>
 <p id="ne" role="alert"></p><button class="pr" id="gb">התחלה</button><p id="ni" hidden>בסיום ההדרכה, השם והציון נשלחים להנהלת בית הספר.</p>
 <section id="fy"><style>#fy{margin-top:26px;border-top:6px solid #f2b63d;background:#fff8e6;border-radius:12px;padding:18px 22px;color:#14203f}#fy h3{margin:0 0 4px;font-size:22px;color:#0b4f7c}#fy p{margin:0 0 12px;font-size:18px;line-height:1.4;max-width:none}#fy dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:10px;margin:0 0 16px}#fy dl:last-child{margin:0;grid-template-columns:1fr 1fr}html,body{height:auto!important}body{min-height:100vh}#fy div{background:#fff;border-radius:10px;padding:10px 12px}#fy dt{font-size:16px;line-height:1.3}#fy dd{margin:0;font-size:27px;font-weight:800;color:#0b4f7c;line-height:1.2}#fy div{display:flex;flex-direction:column-reverse;justify-content:flex-end}</style>
@@ -135,9 +140,9 @@ h1{font-size:clamp(23px,3.2vw,34px);font-weight:800;line-height:1.1;margin:0;col
 </div>
 <div id="en" hidden><h2 id="et" tabindex="-1">סיימתם!</h2><p id="es"></p><p id="sv" role="status"></p><button class="gh" id="re" type="button" hidden>שליחה חוזרת</button>
 <section><div style="--c:#0b4f7c"><h3>מהמחשב</h3><ol><li>ב-Word לוחצים על קובץ, ואז על הדפס. ב-Chrome לוחצים על Ctrl ו-P יחד</li><li>בוחרים מדפסת בלי הודעת שגיאה</li><li>משאירים עותק אחד ולוחצים על הדפס</li><li>מקלידים את הקוד בשדה Password ולוחצים על OK</li><li>יצא טוב? מדפיסים את השאר</li></ol></div>
-<div style="--c:#f2b63d"><h3>צילום רגיל</h3><ol><li>מקלידים סיסמה, לוחצים על התחבר ואז על העתק</li><li>מניחים את הדפים במגש העליון, או על הזכוכית</li><li>יש נקודות צהובות? לוחצים על איפוס</li><li>בוחרים נייר, זום, דו-צדדי וגימור לפי הצורך</li><li>מצלמים עותק אחד ובודקים</li><li>יצא טוב? מצלמים את השאר</li></ol></div>
+<div style="--c:#f2b63d"><h3>צילום רגיל</h3><ol><li>מקלידים סיסמה, לוחצים על התחבר ואז על העתק</li><li>מניחים את הדפים במגש העליון, או על הזכוכית</li><li>יש נקודות צהובות? לוחצים על איפוס</li><li>בוחרים נייר, זום, דו-צדדי וגימור לפי הצורך</li><li>מצלמים עותק אחד ובודקים</li><li>יצא טוב? מצלמים את השאר</li><li>בראש המסך רואים כמה צילומים נשארו לכם</li></ol></div>
 <div style="--c:#8cc490"><h3>חוברת</h3><ol><li>לוחצים על יישום, ואז על חוברת</li><li>לוחצים על דולק</li><li>בוחרים כריכה ימנית</li><li>בוחרים הידוק במרכז וקיפול</li><li>בוחרים נייר A3 ממגש 2</li><li>לוחצים על אישור, ואז על התחל</li><li>נשארים ליד המדפסת ומפנים את המגש אחרי כל 10 חוברות</li></ol></div>
-<div style="--c:#b9c77f"><h3>נייר ותקלות</h3><ol><li>ממלאים את כל המגירה</li><li>מורידים ארגז שלם, לא חבילות</li><li>לא יצאה הדפסה? מוודאים שבוטלה ומאפסים</li><li>תקלה שלא נפתרה? מעדכנים את הרב שמריהו, מבטלים הדפסות ומשאירים שלט</li></ol></div></section>
+<div style="--c:#b9c77f"><h3>נייר ותקלות</h3><ol><li>ממלאים את כל המגירה, ולא משנים את גודל הנייר</li><li>מורידים ארגז שלם, לא חבילות</li><li>לא יצאה הדפסה? מוודאים שבוטלה ומאפסים</li><li>תקלה שלא נפתרה? מעדכנים את הרב שמריהו, מבטלים הדפסות ומשאירים שלט</li></ol></div></section>
 <button class="pr" id="ag">מורה נוסף</button></div>
 </main>
 <script>
@@ -235,7 +240,21 @@ const feed=(x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k})" stroke-line
 const glass=(x,y,k,pg)=>`<g transform="translate(${x} ${y}) scale(${k})" stroke-linejoin="round"><path d="M70 6h860l-40 324H110z" fill="#6b6673" stroke="#14203f" stroke-width="6"/><path d="M70 6h190l6 34H64z" fill="#827c8b" stroke="#14203f" stroke-width="5"/><path d="M128 58h744l-28 246H156z" fill="#fff" stroke="#9fb0c4" stroke-width="4"/><path d="M110 330h780l110 400H0z" fill="#8a8592" stroke="#14203f" stroke-width="6"/><path d="M0 730h1000v80H0z" fill="#514c59" stroke="#14203f" stroke-width="6"/><path d="M210 372h580l98 320H112z" fill="#a9d6ee" stroke="#14203f" stroke-width="5"/><path d="M700 392l-60 280M750 392l-30 280" stroke="#fff" stroke-width="10" opacity=".55"/>${pg}</g>`;
 const gpg='<g class="in"><path d="M213 374h287v316H115z" fill="#fff" stroke="#14203f" stroke-width="5"/></g>',gmk='<path d="M204 366l-50-2 22-32z" fill="#fff" stroke="#14203f" stroke-width="3"/>';
 const GC=[420,372,150,130];
+// המגירה התחתונה
+const stk=(a,d)=>`<g class="${d?'in':''}"><path d="M${a[0]} 290H${a[1]}L${a[2]} 570H${a[3]}z" fill="#fff" stroke="#14203f" stroke-width="5"/><path d="M${a[3]} 570H${a[2]}v64H${a[3]}z" fill="#dfe5ee" stroke="#14203f" stroke-width="5"/><path d="M${a[3]+4} 590H${a[2]-4}M${a[3]+4} 612H${a[2]-4}" stroke="#9fb0c4" stroke-width="4"/></g>`;
+const SR=[850,1210,1268,846],SL=[390,750,754,332];
+const lct=(R,L,ex='')=>svg(`<path d="M300 20h1000v210H300z" fill="#6b6673" stroke="#14203f" stroke-width="6"/><path d="M300 124h1000" stroke="#14203f" stroke-width="5"/><path d="M700 72h200M700 158h200" stroke="#2a2731" stroke-width="14" stroke-linecap="round"/><path d="M360 190h880v50H360z" fill="#1d1b22"/><path d="M380 220h840l95 440H285z" fill="#4a4653" stroke="#14203f" stroke-width="6"/><path d="M800 222v438" stroke="#827c8b" stroke-width="16"/>${L?stk(SL,L==2):''}${R?stk(SR,R==2):''}<path d="M250 660h1100v180H250z" fill="#6b6673" stroke="#14203f" stroke-width="6"/><path d="M640 750h320" stroke="#2a2731" stroke-width="26" stroke-linecap="round"/>${ex}`);
+const arw=(x,y,d)=>`<g transform="translate(${x} ${y}) rotate(${d})"><path d="M-70 0h84" stroke="#f2b63d" stroke-width="26" stroke-linecap="round"/><path d="M8 -42l62 42-62 42z" fill="#f2b63d"/></g>`;
+const mark='<rect x="1330" y="250" width="240" height="190" rx="18" fill="#fff" stroke="#14203f" stroke-width="5"/><path d="M1350 350h200" stroke="#e0301e" stroke-width="7"/><path d="M1428 304h44l-22 38z" fill="#14203f"/><path d="M1350 372h200M1350 390h200M1350 408h200" stroke="#9fb0c4" stroke-width="6"/><path d="M1330 345l-92 24" stroke="#14203f" stroke-width="5"/>';
+const szd=(x,t,w,sz)=>`<rect x="${x}" y="70" width="720" height="800" rx="34" fill="#fff" stroke="#14203f" stroke-width="6"/><text x="${x+360}" y="180" text-anchor="middle" font-size="68" fill="#0b4f7c">${t}</text><path d="M${x+80} 560h560v200H${x+80}z" fill="#6b6673" stroke="#14203f" stroke-width="6"/><path d="M${x+250} 660h220" stroke="#2a2731" stroke-width="24" stroke-linecap="round"/><path d="M${x+360-w/2} 260h${w}v276h-${w}z" fill="#fff" stroke="#14203f" stroke-width="6"/><text x="${x+360}" y="428" text-anchor="middle" font-size="84" fill="#14203f">${sz}</text>`;
 const SC={
+lct0:()=>lct(1,1),
+lct1:()=>lct(0,0,arw(1440,740,90)+NO(800,440)),
+lct2:()=>lct(2,0,arw(1010,430,0)+mark),
+lct3:()=>lct(1,2,arw(590,430,180)),
+lct4:()=>lct(1,1,arw(1440,740,-90)),
+size:()=>svg(szd(840,'מגירת A3',400,'A3')+OK(1470,300)+szd(40,'מגירת A3',280,'A4')+NO(620,300)),
+size2:()=>svg(szd(440,'מגירת A3',0.1,'')+'<text x="800" y="430" text-anchor="middle" font-size="200" fill="#d08a00">?</text>'),
 pl:()=>svg(card(840,1,'במגש העליון',feed(925,230,.55))+card(40,2,'על הזכוכית',glass(125,230,.55,gpg.replace(' class="in"','')))),
 feed:()=>svg(feed(300,70,1)),
 glass:()=>svg(glass(300,64,1,gpg)),
@@ -257,6 +276,9 @@ box:()=>svg([[250,730],[560,730],[870,730]].map(([x])=>BX(x,570)).join('')+BX(40
 jam:()=>svg(MC(560,130,'<g><path d="M-190 170l60-46 34 40 40-52 40 60 60-24" fill="none" stroke="#fff" stroke-width="34" stroke-linejoin="round"/><path d="M-190 170l60-46 34 40 40-52 40 60 60-24" fill="none" stroke="#14203f" stroke-width="4"/></g>')+'<g transform="translate(1220 330)"><path d="M0-110l130 230h-260z" fill="#f2b63d" stroke="#14203f" stroke-width="7" stroke-linejoin="round"/><path d="M0-40v78" stroke="#14203f" stroke-width="18" stroke-linecap="round"/><circle cy="78" r="11" fill="#14203f"/></g>'),
 tell:()=>svg(MC(300,130)+'<g class="in"><path d="M860 200h600q30 0 30 30v200q0 30-30 30h-420l-90 90v-90h-90q-30 0-30-30V230q0-30 30-30z" fill="#fff" stroke="#14203f" stroke-width="6"/><text x="1160" y="310" text-anchor="middle" font-size="62" fill="#0b4f7c">הרב שמריהו,</text><text x="1160" y="395" text-anchor="middle" font-size="54" fill="#14203f">המכונה נתקעה</text></g>'),
 sign:()=>svg(MC(580,130,'<g class="in"><path d="M40 90h360v220H40z" fill="#fff" stroke="#14203f" stroke-width="6" transform="rotate(-3 220 200)"/><g transform="rotate(-3 220 200)"><text x="220" y="185" text-anchor="middle" font-size="58" fill="#b83232">המכונה</text><text x="220" y="255" text-anchor="middle" font-size="58" fill="#b83232">לא תקינה</text></g></g>'))};
+// יתרת הצילומים של המשתמש. המספרים הם דוגמה
+const bal='<div style="position:absolute;left:112px;top:66px;width:772px;height:108px;background:rgb(19,32,72);color:#fff;font:500 27px/33px Heebo,Arial;direction:ltr;box-sizing:border-box;padding:4px 12px"><div style="text-align:right;direction:rtl">יתרת מונה (מקס.):</div><div style="text-align:right">Account Track</div><div style="display:flex;justify-content:space-between;font-size:30px"><span>צבע</span><span>: 150(200)</span><span>שחור</span><span>: 640(1000)</span></div></div>';
+const BK=[470,144,418,32];
 const jobs='<div style="position:absolute;left:1190px;top:0;width:206px;height:58px;background:#1d3f93;color:#fff;border-radius:0 0 8px 8px;font:500 26px/54px Heebo,Arial;text-align:center;direction:rtl">רש\' עבודות</div>';
 const booklet='<svg id="bk" viewBox="0 0 480 430"><path d="M60 40 380 20v370L60 400z" fill="#c9d3e6"/><path d="M40 34 380 14v374L40 396z" fill="#fff" stroke="#0d1b3a" stroke-width="5"/><path d="M380 14c26 4 34 14 34 22v336c0 8-10 14-34 16z" fill="#0091bf" stroke="#0d1b3a" stroke-width="5"/><path d="M397 90v44M397 270v44" stroke="#ffd23f" stroke-width="9" stroke-linecap="round"/><text x="210" y="215" font-family="Heebo,Arial" font-weight="800" font-size="72" text-anchor="middle" fill="#0d1b3a">חוברת</text></svg>';
 const pdot='<div class="dot" style="left:664px;top:604px"></div>';
@@ -376,18 +398,32 @@ const C=[
  {s:'sc',g:'pile',t:'שומרים על ערימת החבילות מסודרת.',r:[]},
  {s:'sc',g:'box',t:'בכל פעם מורידים מלמעלה ארגז שלם, ולא חבילות בודדות.',r:[]}],
  q:{t:'נגמר הנייר במדפסת. מה עושים?',s:'sc',g:'mc',o:['מכניסים את כל החבילה, עד שהמגירה מלאה','מכניסים כמה דפים, בדיוק כמה שצריך עכשיו','מכניסים חצי חבילה ומשאירים את השאר ליד'],a:0,h:'ממלאים תמיד את כל המגירה, ולא משאירים חבילות פתוחות.'}},
+{id:'e',n:'המגירה התחתונה',k:[
+ {s:'sc',g:'lct0',t:'המגירה התחתונה היא מגירה חשמלית גדולה. יש בה מקום לשתי ערימות נייר, אחת מימין ואחת משמאל.',r:[[840,280,440,360],[322,280,440,360]]},
+ {s:'sc',g:'lct1',t:'מושכים את המגירה החוצה בעדינות, ולא נוגעים בחלקים הפנימיים.',r:[]},
+ {s:'sc',g:'lct2',t:'קודם ממלאים את צד ימין. מצמידים את הנייר לדופן הימנית, ולא עוברים את הקו המסומן.',r:[]},
+ {s:'sc',g:'lct3',t:'אחר כך ממלאים את צד שמאל, ומצמידים את הנייר לדופן השמאלית.',r:[]},
+ {s:'sc',g:'lct4',t:'בסוף סוגרים את המגירה עד הסוף.',r:[]},
+ {s:'sc',g:'size',t:'אסור לשנות את גודל הנייר באף מגירה. במגירה של A3 שמים רק נייר A3.',v:'אסור לשנות את גודל הנייר באף מגירה. במגירה של איי שלוש שמים רק נייר איי שלוש.',r:[]}],
+ q:{t:'נגמר הנייר במגירה של A3, ויש לידכם רק נייר A4. מה עושים?',v:'נגמר הנייר במגירה של איי שלוש, ויש לידכם רק נייר איי ארבע. מה עושים?',s:'sc',g:'size2',o:['שמים נייר A4 במגירה של A3, רק להיום','מזיזים את המסילות ומתאימים את המגירה ל-A4','לא משנים את המגירה, ומביאים נייר A3'],a:2,h:'אסור לשנות את גודל הנייר באף מגירה.'}},
 {id:'13',n:'תקלות',k:[
  {s:'copy',t:'אם הדפסה לא יצאה, מכל סיבה שהיא, קודם כול מוודאים שהיא בוטלה.',r:[[1190,0,206,58]],z:1.5,x:jobs},
  {s:'copy',t:'אחר כך מאפסים את המכונה.',r:['rs'],z:1.3,tap:1},
  {s:'sc',g:'jam',t:'אם המכונה נתקעה, פועלים בעדינות לפי ההוראות.',r:[]},
  {s:'sc',g:'tell',t:'אם הבעיה לא נפתרה, מעדכנים את הרב שמריהו ומבטלים את כל ההדפסות.',r:[]},
  {s:'sc',g:'sign',t:'משאירים על המכונה דף שכתוב בו שהיא לא תקינה, כדי שמורים אחרים לא ייתקעו.',r:[]}],
- q:{t:'המכונה נתקעה, ולא הצלחתם לפתור את הבעיה. מה עושים?',s:'sc',g:'jam',o:['שולחים את ההדפסה שוב, עד שהיא יוצאת','משאירים הכול כמו שהוא והולכים למדפסת אחרת','מעדכנים את הרב שמריהו, מבטלים את ההדפסות ומשאירים שלט'],a:2,h:'חשוב שיידעו על התקלה, ושמורים אחרים לא ייתקעו גם הם.'}}
+ q:{t:'המכונה נתקעה, ולא הצלחתם לפתור את הבעיה. מה עושים?',s:'sc',g:'jam',o:['שולחים את ההדפסה שוב, עד שהיא יוצאת','משאירים הכול כמו שהוא והולכים למדפסת אחרת','מעדכנים את הרב שמריהו, מבטלים את ההדפסות ומשאירים שלט'],a:2,h:'חשוב שיידעו על התקלה, ושמורים אחרים לא ייתקעו גם הם.'}},
+{id:'f',n:'כמה נשאר לי',k:[
+ {s:'sc',g:'login2',t:'כדי לראות כמה צילומים נשארו לכם, מקלידים את הסיסמה במדפסת ולוחצים על התחבר.',r:[LG],tap:1},
+ {s:'sc',g:'home',t:'במסך הראשי לוחצים על העתק.',r:[TL(0,0)],tap:1},
+ {s:'copy',x:bal,t:'בחלק העליון של המסך כתוב כמה צילומים נשארו לכם, בשחור ובצבע.',r:[[104,60,788,120]],z:1.5},
+ {s:'copy',x:bal,t:'המספר הראשון הוא כמה נשאר, והמספר שבסוגריים הוא המכסה המלאה.',r:[BK],z:1.5}],
+ q:{t:'לפי המסך, כמה צילומים בשחור נשארו למורה?',s:'copy',x:bal,o:['640','1000','150'],a:0,h:'מסתכלים ליד המילה שחור, על המספר שלפני הסוגריים.'}}
 ];
 let i=0,k=0,run=0,playing=false,voice=null,vOn=true,mode='start',first=C.map(()=>null),max=0,cur=null;
 let who='',tid='';
-try{const d=JSON.parse(sessionStorage.pr9||'null');if(d&&d.max<C.length){max=i=d.max;first=d.first;who=d.who||'';tid=d.tid||''}}catch(e){}
-const save=()=>{try{sessionStorage.pr9=JSON.stringify({max,first,who,tid})}catch(e){}};
+try{const d=JSON.parse(sessionStorage.pr11||'null');if(d&&d.max<C.length){max=i=d.max;first=d.first;who=d.who||'';tid=d.tid||''}}catch(e){}
+const save=()=>{try{sessionStorage.pr11=JSON.stringify({max,first,who,tid})}catch(e){}};
 const rc=r=>typeof r=='string'?R[r]:r;
 const cam=(b,z=1)=>{const w=$('st').clientWidth,q=w/1600;let x=0,y=0;if(b&&z>1){x=Math.min(Math.max(b[0]+b[2]/2-800/z,0),1600-1600/z);y=Math.min(Math.max(b[1]+b[3]/2-469/z,0),938-938/z)}$('wd').style.transform=`scale(${q*z}) translate(${-x}px,${-y}px)`};
 const show=o=>{cur=o;for(const s of['copy','app','off','book','booka3','tray1','tray2'])$('s-'+s).classList.toggle('on',o.s==s);$('ms').classList.toggle('on',o.s=='ms');
@@ -398,7 +434,7 @@ const show=o=>{cur=o;for(const s of['copy','app','off','book','booka3','tray1','
  const u=r.length?[Math.min(...r.map(a=>a[0])),Math.min(...r.map(a=>a[1]))]:null;
  if(u){u[2]=Math.max(...r.map(a=>a[0]+a[2]))-u[0];u[3]=Math.max(...r.map(a=>a[1]+a[3]))-u[1]}
  cam(o.f||u,o.z);const t=$('tp');t.className='';if(o.tap&&r.length){const a=r[r.length-1];t.style.cssText=`left:${a[0]+a[2]/2}px;top:${a[1]+a[3]/2}px;--d:${Math.max(1200,len(o)-1500)}ms`;void t.offsetWidth;t.className='go'}};
-const DUR={"0-0":2.66,"0-1":4.26,"0-2":7.96,"0-3":3.79,"0-q":3.56,"1-0":4.67,"1-1":4.23,"1-2":5.13,"1-3":5.61,"1-q":2.86,"2-0":6.88,"2-1":7.39,"2-2":5.75,"2-3":4.61,"2-4":7.74,"2-q":3.53,"3-0":9.47,"3-1":7.83,"3-2":3.03,"3-3":5.0,"3-4":9.6,"3-q":4.38,"4-0":5.14,"4-1":7.9,"4-2":6.55,"4-3":6.05,"4-q":5.38,"5-0":7.84,"5-1":4.05,"5-2":5.58,"5-3":6.02,"5-4":1.89,"5-q":3.85,"12-0":3.56,"12-1":5.03,"12-2":2.48,"12-3":4.65,"12-q":2.42,"13-0":4.7,"13-1":2.18,"13-2":3.59,"13-3":4.59,"13-4":4.71,"13-q":4.69,"6-0":4.31,"6-1":2.82,"6-2":4.88,"6-q":2.59,"7-0":3.53,"7-1":2.83,"7-2":2.72,"7-3":3.74,"7-4":2.75,"7-q":1.87,"8-0":3.31,"8-1":2.88,"8-2":3.16,"8-3":3.51,"8-q":4.98,"9-0":4.43,"9-1":2.99,"9-2":8.63,"9-3":5.5,"9-4":5.24,"9-q":3.96,"10-0":2.6,"10-1":3.71,"10-2":1.92,"10-3":1.58,"10-q":4.43,"11-0":5.17,"11-1":3.41,"11-2":3.43,"11-3":3.46,"11-4":4.07,"11-q":1.29,"a-0":5.59,"a-1":1.88,"a-2":2.55,"a-q":2.52,"b-0":3.12,"b-1":5.13,"b-2":2.04,"b-3":2.7,"b-q":4.27,"c-4":1.92,"c-0":5.27,"c-1":3.52,"c-2":3.95,"c-3":4.24,"c-5":3.86,"c-6":3.89,"c-7":1.75,"c-q":4.34,"d-0":4.91,"d-1":6.7,"d-2":7.77,"d-3":3.77,"d-q":2.36};
+const DUR={"0-0":2.66,"0-1":4.26,"0-2":7.96,"0-3":3.79,"0-q":3.56,"1-0":4.67,"1-1":4.23,"1-2":5.13,"1-3":5.61,"1-q":2.86,"2-0":6.88,"2-1":7.39,"2-2":5.75,"2-3":4.61,"2-4":7.74,"2-q":3.53,"3-0":9.47,"3-1":7.83,"3-2":3.03,"3-3":5.0,"3-4":9.6,"3-q":4.38,"4-0":5.14,"4-1":7.9,"4-2":6.55,"4-3":6.05,"4-q":5.38,"5-0":7.84,"5-1":4.05,"5-2":5.58,"5-3":6.02,"5-4":1.89,"5-q":3.85,"12-0":3.56,"12-1":5.03,"12-2":2.48,"12-3":4.65,"12-q":2.42,"13-0":4.7,"13-1":2.18,"13-2":3.59,"13-3":4.59,"13-4":4.71,"13-q":4.69,"6-0":4.31,"6-1":2.82,"6-2":4.88,"6-q":2.59,"7-0":3.53,"7-1":2.83,"7-2":2.72,"7-3":3.74,"7-4":2.75,"7-q":1.87,"8-0":3.31,"8-1":2.88,"8-2":3.16,"8-3":3.51,"8-q":4.98,"9-0":4.43,"9-1":2.99,"9-2":8.63,"9-3":5.5,"9-4":5.24,"9-q":3.96,"10-0":2.6,"10-1":3.71,"10-2":1.92,"10-3":1.58,"10-q":4.43,"11-0":5.17,"11-1":3.41,"11-2":3.43,"11-3":3.46,"11-4":4.07,"11-q":1.29,"a-0":5.59,"a-1":1.88,"a-2":2.55,"a-q":2.52,"b-0":3.12,"b-1":5.13,"b-2":2.04,"b-3":2.7,"b-q":4.27,"c-4":1.92,"c-0":5.27,"c-1":3.52,"c-2":3.95,"c-3":4.24,"c-5":3.86,"c-6":3.89,"c-7":1.75,"c-q":4.34,"d-0":4.91,"d-1":6.7,"d-2":7.77,"d-3":3.77,"d-q":2.36,"f-1":2.7,"e-0":7.03,"e-1":4.17,"e-2":6.05,"e-3":4.24,"e-4":2.53,"e-5":6.38,"e-q":5.65,"f-0":6.07,"f-2":4.65,"f-3":4.95,"f-q":3.15};
 const REC=true; // true: מנגן את הקריינות מתיקיית voice
 const len=o=>REC&&vOn&&DUR[C[i].id+'-'+k]?Math.max(2900,DUR[C[i].id+'-'+k]*1000+250):Math.max(3300,o.t.length*72);
 // קריינות: קובץ לכל משפט, audio/<קטע>-<משפט>.mp3
@@ -455,4 +491,19 @@ if(max){$('gb').textContent='המשך מקטע '+(i+1)}
 const ro=new ResizeObserver(()=>{if(cur){if(cur.f)return cam(cur.f,cur.z);const r=(cur.r||[]).map(rc);const a=r[0];if(!a)cam();else{const x=Math.min(...r.map(a=>a[0])),y=Math.min(...r.map(a=>a[1]));cam([x,y,Math.max(...r.map(a=>a[0]+a[2]))-x,Math.max(...r.map(a=>a[1]+a[3]))-y],cur.z)}}});
 chaps();ro.observe($('st'));
 }
-</script></body></html>
+</script>
+<script>
+// הדמות בעמוד הפתיחה. GD: אורך ההקלטה של כל משפט בשניות
+{const GD={"g-0":4.2,"g-1":5.7,"g-2":5.82,"g-3":4.49,"g-4":7.04},GL=["שלום! רגע לפני שמתחילים, יש לי משהו לספר לכם.", "מתחילת השנה יצאו מהמדפסות שלנו יותר מ-411,000 הדפסות!", "זה בערך 13,700 הדפסות לכל כיתה, כ-150 בכל יום.", "כל דף שנחסוך ישאיר יותר תקציב לדברים שהתלמידים באמת צריכים.", "אז לפני שמדפיסים, חושבים רגע: כמה עותקים צריך, ואפשר משני הצדדים? תודה רבה!"],$=x=>document.getElementById(x),g=$('gy'),au=new Audio();let n=0,tm,snd=false;
+const voiced=()=>GL.every((_,j)=>GD['g-'+j]);
+const stop=()=>{clearTimeout(tm);au.pause();g.classList.remove('tk')};
+const say=()=>{clearTimeout(tm);if(n>=GL.length){g.classList.remove('tk');$('gr').textContent=voiced()?'להשמיע שוב':'עוד פעם';return}
+ $('gt').textContent=GL[n];g.classList.add('tk');const k='g-'+n,d=GD[k]?GD[k]*1000:1200+GL[n].length*62;
+ if(snd&&GD[k]){au.src=(window.AUD&&AUD[k])||'voice/'+k+'.mp3';au.play().catch(()=>{})}
+ tm=setTimeout(()=>{g.classList.remove('tk');n++;tm=setTimeout(say,450)},d)};
+const go=v=>{stop();n=0;snd=v;$('gr').textContent=v?'מההתחלה':voiced()?'להשמעה עם קול':'עוד פעם';say()};
+$('gr').onclick=()=>go(voiced());
+new MutationObserver(()=>{if($('nm').hidden)stop()}).observe($('nm'),{attributes:true,attributeFilter:['hidden']});
+if(!$('nm').hidden)go(false)}
+</script>
+</body></html>
