@@ -1,13 +1,13 @@
-// שמירת תוצאות ההדרכה למדפסת בגיליון.
-// מדביקים ב: Extensions > Apps Script, ואז Deploy > New deployment > Web app
-const TAB = 'תוצאות';
+// שמירת תוצאות ההדרכות בגיליון. לכל הדרכה יש לשונית משלה.
+// עדכון: Deploy > Manage deployments > עיפרון > Version: New version > Deploy. כך הכתובת לא משתנה
+const TABS = { 'printer': 'תוצאות', 'report-cards': 'תעודות' };
 const HEAD = ['תאריך', 'שם', 'ציון', 'מתוך', 'קטעים עם טעות', 'מזהה'];
 
-function sheet_() {
+function sheet_(tab) {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
-  let sh = ss.getSheetByName(TAB);
-  if (!sh) {
-    sh = ss.insertSheet(TAB, 0);
+  let sh = ss.getSheetByName(tab);
+  if (!sh) sh = ss.insertSheet(tab, ss.getSheets().length);
+  if (sh.getLastRow() === 0) {
     sh.setRightToLeft(true);
     sh.appendRow(HEAD);
     sh.getRange(1, 1, 1, HEAD.length).setFontWeight('bold').setBackground('#0b4f7c').setFontColor('#ffffff');
@@ -33,10 +33,12 @@ function doPost(e) {
   try {
     lock.waitLock(15000);
     const d = JSON.parse(e.postData.contents);
+    const tab = TABS[d.course || 'printer'];
+    if (!tab) return reply_({ ok: false });
     const name = text_(d.name, 60), id = text_(d.id, 40);
     const score = Number(d.score), total = Number(d.total);
     if (!name || !id || !(total > 0 && total <= 50) || !(score >= 0 && score <= total)) return reply_({ ok: false });
-    const sh = sheet_(), last = sh.getLastRow();
+    const sh = sheet_(tab), last = sh.getLastRow();
     if (last > 1 && sh.getRange(2, 6, last - 1, 1).createTextFinder(id).matchEntireCell(true).findNext()) return reply_({ ok: true });
     const missed = Array.isArray(d.missed) ? text_(d.missed.slice(0, 50).join(', '), 300) : '';
     sh.appendRow([new Date(), name, score, total, missed, id]);
@@ -50,5 +52,5 @@ function doPost(e) {
 
 // פתיחת הכתובת בדפדפן מראה רק שהחיבור עובד, בלי שמות
 function doGet() {
-  return ContentService.createTextOutput('OK');
+  return ContentService.createTextOutput('OK 3');
 }
